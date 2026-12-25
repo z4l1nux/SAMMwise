@@ -54,13 +54,13 @@ changed in v2.2.0:
 
 ## Scope (out / deferred)
 
-- Renaming the practices whose catalogue name differs from the official one:
-  `Security Architecture` (official `Secure Architecture`), `Requirements Testing`
-  (`Requirements-driven Testing`) and `Operations Management`
-  (`Operational Management`). The catalogue name is the key of targets and action
-  plans stored in users' browsers and of the chart translations; renaming needs a
-  data migration (decision below). The questionnaire panels already use the
-  official names, except `Security Architecture`.
+- Renaming the practice `Security Architecture` (official `Secure Architecture`)
+  and the catalogue keys `Requirements Testing` and `Operations Management`. The
+  catalogue name is the key of targets and action plans stored in users' browsers
+  and of the chart translations; renaming needs a data migration (decision
+  below). Users already see the official names for the last two (the chart labels
+  say `Requirements-driven Testing` and `Operational Management`) and in the
+  questionnaire; only `Security Architecture` is shown under a non-official name.
 - Warning on import when a report was saved with another SAMM version.
 - Practice, stream and activity descriptions (long texts), maturity-level texts,
   and the other languages the SAMM project publishes.
@@ -75,9 +75,10 @@ changed in v2.2.0:
   same**. Only the sentence an answer refers to is reworded.
 - **Keep `Security Architecture`** (user decision, 2026-12-25): no migration, the
   divergence from the official name is documented here and in the CHANGELOG. The
-  same reasoning keeps the catalogue names `Requirements Testing` and
-  `Operations Management`; this was noticed afterwards, while preparing
-  screenshots, and is recorded here so the documentation matches the code.
+  same reasoning keeps the catalogue keys `Requirements Testing` and
+  `Operations Management` (displayed with the official names); this was noticed
+  afterwards, while preparing screenshots, and is recorded here so the
+  documentation matches the code.
 - **Version stamp is informational** (user decision): files without the field
   keep loading; no new warning or import rule.
 - **Two pull requests** (user decision): this update first, README screenshots

@@ -43,6 +43,7 @@
 ## Known limitations
 - `npm run typecheck` is broken before and after this change (`tsgo` is not a
   dependency); validated with `tsc --noEmit`.
-- Three catalogue names differ from the model on purpose (`Security Architecture`,
-  `Requirements Testing`, `Operations Management`); a test pins them.
+- Three catalogue keys differ from the model on purpose (`Security Architecture`,
+  `Requirements Testing`, `Operations Management`); a test pins them. Only the
+  first is also displayed under a non-official name.
 - The Portuguese texts need a human review.
