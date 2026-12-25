@@ -10,7 +10,7 @@
   },
   "home": {
     "title": "SAMMwise",
-    "subtitle": "Ferramenta de Avaliação OWASP SAMM",
+    "subtitle": "Ferramenta de Avaliação SAMM",
     "description": "SAMMwise fornece uma interface conveniente baseada em navegador para capturar respostas de avaliação SAMM. Com esta ferramenta, os usuários podem:",
     "features": {
       "feature1": "Inserir respostas para uma única avaliação",
@@ -152,8 +152,8 @@
     "redirect": "Voltando para a"
   },
   "footer": {
-    "copyright": "© 2026 SAMMwise - Fundação OWASP",
-    "madeWith": "Feito com ❤️ pela Comunidade OWASP"
+    "copyright": "© 2026 SAMMwise",
+    "modelAttribution": "Questionário baseado no OWASP SAMM, licenciado sob CC BY-SA 4.0"
   },
   "buttons": {
     "next": "Próximo",
@@ -313,7 +313,7 @@
     "plansTitle": "SAMMwise | Planos de Ação",
     "aboutTitle": "SAMMwise | Sobre",
     "aiTitle": "SAMMwise | Configurações de IA",
-    "description": "Ferramenta de Avaliação OWASP SAMM - Avalie a maturidade de segurança de software da sua organização",
+    "description": "Ferramenta de Avaliação SAMM - Avalie a maturidade de segurança de software da sua organização",
     "keywords": "owasp, samm, segurança, avaliação, modelo de maturidade, segurança de software"
   }
 }

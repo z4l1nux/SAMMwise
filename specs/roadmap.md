@@ -80,6 +80,12 @@ Próxima fase a ser definida em sessão futura.
 - [x] Spec `specs/2026-12-25-samm-2-2-0/`
 - Decisão: as práticas "Security Architecture", "Requirements Testing" e "Operations Management" mantêm o nome do catálogo (os oficiais são "Secure Architecture", "Requirements-driven Testing" e "Operational Management"); renomear exigiria migrar targets/planos do `localStorage`
 
+## Phase 12 — Remoção do branding OWASP ✅
+
+- [x] Logo/wordmark da OWASP removidos do navbar, rodapé e README; textos "OWASP Foundation", "Made with ❤️ by the OWASP Community" e link do Slack removidos
+- [x] Badge de licença aponta para este repositório; crédito do modelo (CC BY-SA 4.0) mantido no rodapé e README
+- [x] Teste de guarda (`__tests__/branding.test.ts`); spec `specs/2026-12-25-remove-owasp-branding/`
+
 ## Próximas Fases
 
 Definidas em sessão futura. Candidatas levantadas mas não priorizadas:
