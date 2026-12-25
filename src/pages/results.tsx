@@ -23,6 +23,7 @@ import GapAnalysisSection from '../features/maturity/GapAnalysisSection';
 import Dataset from '../features/assessment/graphs/datasetprops';
 import assessmentCalculator from '../features/assessment/graphs/testCalculator';
 import SurveyButton from '../components/buttons/surveybuttons';
+import { stampVersion } from '../features/assessment/sammVersion';
 import type { GetServerSideProps } from 'next';
 import type {
     ScoreData, ScorePayload, PreviousPayload, PracticeRow, ScoreBand, AnalysisResult,
@@ -457,7 +458,7 @@ const Results = () => {
                             <p className="font-semibold mb-3 text-slate-200">{t('saveJson')}</p>
                             <button className="btn" onClick={() =>
                                 saveText(
-                                    JSON.stringify(dataENV[0]),
+                                    JSON.stringify(stampVersion(dataENV[0])),
                                     `${scoreData?.company || 'SAMM'}-${scoreData?.project || 'Assessment'}.json`
                                 )
                             }>

@@ -16,6 +16,12 @@ The mission of OWASP Software Assurance Maturity Model (SAMM) is to be the prime
 
 **SAMMwise** is an open source Web App to calculate the Maturity score of an individual, enterprise, or project using the SAMM model. The application walks you through the assessment, allows you to save and re-use previously completed assessments, and presents the results in a similar style to the spreadsheet.
 
+### 📐 SAMM model version
+
+The questionnaire follows **OWASP SAMM 2.2.0** (released 2026-07-06): 5 business functions, 15 security practices, 30 streams and 90 questions, with the question text, quality criteria and answer options taken verbatim from the [official model](https://github.com/owaspsamm/core/tree/v2.2.0). Assessment files you save are stamped with `"SAMM Version": "2.2.0"`; files without the field (saved by earlier builds) still load and score the same, because answers are stored by question position.
+
+One practice keeps its pre-2.0 name: this app says **Security Architecture**, the model says *Secure Architecture*. The name is the key of the targets and action plans stored in your browser, so it is not renamed.
+
 ## ✨ What's New in This Version
 
 This is a **modernized, redesigned, and security-hardened version** of SAMMwise with significant improvements:
@@ -44,7 +50,7 @@ This is a **modernized, redesigned, and security-hardened version** of SAMMwise 
 - ✅ **Custom Gauge Charts** - Built with Chart.js for better compatibility
 - ✅ **Improved Performance** - Faster load times and rendering
 - ✅ **i18n Support** - Multi-language support (English & Portuguese) via next-intl v4
-- ✅ **Unit Tests** - Jest 30 + React Testing Library (123 tests)
+- ✅ **Unit Tests** - Jest 30 + React Testing Library (184 tests)
 - ✅ **scroll-padding-top** — global CSS offset ensures sticky navbar never overlaps scrollIntoView targets
 
 ### 🤖 AI-Powered Analysis
@@ -204,7 +210,7 @@ sammwise/
 │   ├── types/                  # Shared TypeScript types (index.ts)
 │   ├── messages/               # i18n translation files (en.json, pt.json)
 │   └── styles/                 # Global CSS (Tailwind v4, SurveyJS dark overrides)
-├── __tests__/                  # Jest unit tests (168 tests)
+├── __tests__/                  # Jest unit tests (184 tests)
 └── public/                     # Static assets
 ```
 

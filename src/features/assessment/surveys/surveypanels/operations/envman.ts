@@ -1,6 +1,6 @@
 const envman = () => {return ({
     "type": "panel",
-    "name": "Environmental Management",
+    "name": "Environment Management",
     "elements": [
       {
         "type": "radiogroup",
@@ -171,7 +171,7 @@ const envman = () => {return ({
         ]
       }
     ],
-    "title": "Environmental Management",
+    "title": "Environment Management",
     "state": "collapsed"
   });}
 export default envman;

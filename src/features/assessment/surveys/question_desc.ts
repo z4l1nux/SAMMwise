@@ -1,15 +1,15 @@
 const question_desc = ()=>{ 
     return (
       {
-         "Do you understand the enterprise-wide risk appetite for your applications ?":[
+         "Do you understand the enterprise-wide risk appetite for your applications?":[
             "You capture the risk appetite of your organization's executive leadership",
-            "The organization's leadership vet and approve the set of risks",
+            "The organization's leadership vets and approves the set of risks",
             "You identify the main business and technical threats to your assets and data",
             "You document risks and store them in an accessible location"
          ],
          "Do you use a set of metrics to measure the effectiveness and efficiency of the application security program across applications?":[
             "You document each metric, including a description of the sources, measurement coverage, and guidance on how to use it to explain application security trends",
-            "Metrics include measures of efforts, results, and the environment measurement categories",
+            "Metrics include measures of effort, results, and environment measurement categories",
             "Most of the metrics are frequently measured, easy or inexpensive to gather, and expressed as a cardinal number or a percentage",
             "Application security and development teams publish metrics"
          ],
@@ -20,9 +20,9 @@ const question_desc = ()=>{
             "The plan lays out a roadmap for strategic and tactical initiatives",
             "You have buy-in from stakeholders, including development teams"
          ],
-         "Did you define Key Perfomance Indicators (KPI) from available application security metrics?":[
-            "You defined KPIs after gathering enough information to establish realistic objectives",
-            "You developed KPIs with the buy-in from the leadership and teams responsible for application security",
+         "Have you defined Key Performance Indicators (KPIs) from available application security metrics?":[
+            "You define KPIs after gathering enough information to establish realistic objectives",
+            "You develop KPIs with buy-in from the leadership and teams responsible for application security",
             "KPIs are available to the application teams and include acceptability thresholds and guidance in case teams need to take action",
             "Success of the application security program is clearly visible based on defined KPIs"
          ],
@@ -37,7 +37,7 @@ const question_desc = ()=>{
             "KPIs and application security metrics trigger most of the changes to the application security strategy"
          ],
          "Do you have and apply a common set of policies and standards throughout your organization?":[
-            "You have adapted existing standards appropriate for the organization\u00e2\u20ac\u2122s industry to account for domain-specific considerations",
+            "You have adapted existing standards appropriate for the organization’s industry to account for domain-specific considerations",
             "Your standards are aligned with your policies and incorporate technology-specific implementation guidance"
          ],
          "Do you have a complete picture of your external compliance obligations?":[
@@ -64,10 +64,11 @@ const question_desc = ()=>{
          ],
          "Do you require employees involved with application development to take SDLC training?":[
             "Training is repeatable, consistent, and available to anyone involved with software development lifecycle",
-            "Training includes the latest OWASP Top 10 if appropriate and includes concepts such as Least Privilege, Defense-in-Depth, Fail Secure (Safe), Complete Mediation, Session Management, Open Design, and Psychological Acceptability",
+            "Training includes relevant content from the latest OWASP Top 10 and covers concepts such as Least Privilege, Defense-in-Depth, Fail Secure (Safe), Complete Mediation, Session Management, Open Design, and Psychological Acceptability",
             "Training requires a sign-off or an acknowledgement from attendees",
-            "You have updated the training in the last 12 months",
-            "Training is required during employees' onboarding process"
+            "You have reviewed the training content within the last 12 months, and have completed any required updates",
+            "All new covered staff are required to complete training during their onboarding process",
+            "Existing covered staff are required to complete training when content is added/revised, or complete refresher training at least every 24 months, whichever comes first"
          ],
          "Have you identified a Security Champion for each development team?":[
             "Security Champions receive appropriate training",
@@ -116,18 +117,18 @@ const question_desc = ()=>{
             "You validate the quality of the risk profile manually and/or automatically",
             "The application risk profiles are stored in a central inventory"
          ],
-         "Do you use a standard methodology, aligned on your application risk levels?":[
+         "Do you use a standard methodology, aligned with your application risk levels?":[
             "You train your architects, security champions, and other stakeholders on how to do practical threat modeling",
             "Your threat modeling methodology includes at least diagramming, threat identification, design flaw mitigations, and how to validate your threat model artifacts",
             "Changes in the application or business context trigger a review of the relevant threat models",
-            "You capture the threat modeling artifacts with tools that are used by your application teams"
+            "You capture the threat modeling artifacts with tools used by your application teams"
          ],
          "Do you regularly review and update the risk profiles for your applications?":[
             "The organizational risk standard considers historical feedback to improve the evaluation method",
             "Significant changes in the application or business context trigger a review of the relevant risk profiles"
          ],
          "Do you regularly review and update the threat modeling methodology for your applications?":[
-            "The threat model methodology considers historical feedback for improvement",
+            "The threat modeling methodology considers historical feedback for improvement",
             "You regularly (e.g., yearly) review the existing threat models to verify that no new threats are relevant for your applications",
             "You automate parts of your threat modeling process with threat modeling tools"
          ],
@@ -141,14 +142,14 @@ const question_desc = ()=>{
             "A vendor questionnaire is available and used to assess the strengths and weaknesses of your suppliers"
          ],
          "Do you define, structure, and include prioritization in the artifacts of the security requirements gathering process?":[
-            "Security requirements take into consideration domain specific knowledge when applying policies and guidance to product development",
+            "Security requirements take into consideration domain-specific knowledge when applying policies and guidance to product development",
             "Domain experts are involved in the requirements definition process",
-            "You have an agreed upon structured notation for security requirements",
+            "You have an agreed-upon structured notation for security requirements",
             "Development teams have a security champion dedicated to reviewing security requirements and outcomes"
          ],
          "Do vendors meet the security responsibilities and quality measures of service level agreements defined by the organization?":[
             "You discuss security requirements with the vendor when creating vendor agreements",
-            "Vendor agreements provide specific guidance on security defect remediation within an agreed upon timeframe",
+            "Vendor agreements provide specific guidance on security defect remediation within an agreed-upon timeframe",
             "The organization has a templated agreement of responsibilities and service levels for key vendor security processes",
             "You measure key performance indicators"
          ],
@@ -159,7 +160,7 @@ const question_desc = ()=>{
             "The framework is adaptable to specific business requirements"
          ],
          "Are vendors aligned with standard security controls and software development tools and processes that the organization utilizes?":[
-            "The vendor has a secure SDLC that includes secure build, secure deployment, defect management, and incident management that align with those used in your organization",
+            "The vendor has a secure SDLC that includes secure build, secure deployment, defect management, and incident management, meets the security expectations of your organization, and is able to demonstrate operating effectiveness of practices.",
             "You verify the solution meets quality and security objectives before every major release",
             "When standard verification processes are not available, you use compensating controls such as software composition analysis and independent penetration testing"
          ],
@@ -169,7 +170,7 @@ const question_desc = ()=>{
             "Relevant stakeholders understand security principles"
          ],
          "Do you evaluate the security quality of important technologies used for development?":[
-            "You have a list of the most important technologies used in or in support of each application",
+            "You have a list of the most important technologies used in, or in support of, each application",
             "You identify and track technological risks",
             "You ensure the risks to these technologies are in line with the organizational baseline"
          ],
@@ -191,17 +192,17 @@ const question_desc = ()=>{
          ],
          "Do you enforce the use of recommended technologies within the organization?":[
             "You monitor applications regularly for the correct use of the recommended technologies",
-            "You solve violations against the list accoranding to organizational policies",
+            "You solve violations against the list according to organizational policies",
             "You take action if the number of violations falls outside the yearly objectives"
          ],
          "Is your full build process formally described?":[
             "You have enough information to recreate the build processes",
-            "Your build documentation up to date",
+            "Your build documentation is up to date",
             "Your build documentation is stored in an accessible location",
             "Produced artifact checksums are created during build to support later verification",
             "You harden the tools that are used within the build process"
          ],
-         "Do you have solid knowledge about dependencies you're relying on?":[
+         "Do you have solid knowledge of the dependencies you rely on?":[
             "You have a current bill of materials (BOM) for every application",
             "You can quickly find out which applications are affected by a particular CVE",
             "You have analyzed, addressed, and documented findings from dependencies at least once in the last three months"
@@ -211,7 +212,7 @@ const question_desc = ()=>{
             "Your build tools are hardened as per best practice and vendor guidance",
             "You encrypt the secrets required by the build tools and control access based on the principle of least privilege"
          ],
-         "Do you handle 3rd party dependency risk by a formal process?":[
+         "Do you handle third-party dependency risk through a formal process?":[
             "You keep a list of approved dependencies that meet predefined criteria",
             "You automatically evaluate dependencies for new CVEs and alert responsible staff",
             "You automatically detect and alert to license changes with possible impact on legal application usage",
@@ -220,11 +221,11 @@ const question_desc = ()=>{
          ],
          "Do you enforce automated security checks in your build processes?":[
             "Builds fail if the application doesn't meet a predefined security baseline",
-            "You have a maximum accepted severity for vulnerabilties",
+            "You have a maximum accepted severity for vulnerabilities",
             "You log warnings and failures in a centralized system",
             "You select and configure tools to evaluate each application against its security requirements at least once a year"
          ],
-         "Do you prevent build of software if it's affected by vulnerabilities in dependencies?":[
+         "Do you prevent the build of software if it is affected by vulnerabilities in dependencies?":[
             "Your build system is connected to a system for tracking 3rd party dependency risk, causing build to fail unless the vulnerability is evaluated to be a false positive or the risk is explicitly accepted",
             "You scan your dependencies using a static analysis tool",
             "You report findings back to dependency authors using an established responsible disclosure process",
@@ -232,7 +233,7 @@ const question_desc = ()=>{
          ],
          "Do you use repeatable deployment processes?":[
             "You have enough information to run the deployment processes",
-            "Your deployment documentation up to date",
+            "Your deployment documentation is up to date",
             "Your deployment documentation is accessible to relevant stakeholders",
             "You ensure that only defined qualified personnel can trigger a deployment",
             "You harden the tools that are used within the deployment process"
@@ -251,12 +252,12 @@ const question_desc = ()=>{
          "Do you inject production secrets into configuration files during deployment?":[
             "Source code files no longer contain active application secrets",
             "Under normal circumstances, no humans access secrets during deployment procedures",
-            "You log and alert to any abnormal access to secrets"
+            "You log and alert when abnormal secrets access is attempted"
          ],
          "Do you consistently validate the integrity of deployed artifacts?":[
             "You prevent or roll back deployment if you detect an integrity breach",
             "The verification is done against signatures created during the build time",
-            "If checking of signatures is not possible (e.g. externally build software), you introduce compensating measures"
+            "If checking of signatures is not possible (e.g. externally built software), you introduce compensating measures"
          ],
          "Do you practice proper lifecycle management for application secrets?":[
             "You generate and synchronize secrets using a vetted solution",
@@ -269,10 +270,10 @@ const question_desc = ()=>{
             "The process includes a strategy for handling false positives and duplicate entries",
             "The defect management system covers defects from various sources and activities"
          ],
-         "Do you use basic metrics about recorded security defects to carry out quick win improvement activities?":[
-            "You analyzed your recorded metrics at least once in the last year",
+         "Do you use basic metrics about recorded security defects to carry out quick-win improvement activities?":[
+            "You have analyzed your recorded metrics at least once in the last year",
             "At least basic information about this initiative is recorded and available",
-            "You have identified and carried out at least one quick win activity based on the data"
+            "You have identified and carried out at least one quick-win activity based on the data"
          ],
          "Do you keep an overview of the state of security defects across the organization?":[
             "A single severity scheme is applied to all defects across the organization",
@@ -285,13 +286,13 @@ const question_desc = ()=>{
             "You regularly share technical details about security defects among teams"
          ],
          "Do you enforce SLAs for fixing security defects?":[
-            "You automatically alert of SLA breaches and transfer respective defects to the risk management process",
+            "You automatically generate alerts for SLA breaches and transfer respective defects to the risk management process",
             "You integrate relevant tooling (e.g. monitoring, build, deployment) with the defect management system"
          ],
-         "Do you regularly evaluate the effectiveness of your security metrics so that its input helps drive your security strategy?":[
-            "You have analyzed the effectivenss of the security metrics at least once in the last year",
+         "Do you regularly evaluate the effectiveness of your security metrics so that their input helps drive your security strategy?":[
+            "You have analyzed the effectiveness of the security metrics at least once in the last year",
             "Where possible, you verify the correctness of the data automatically",
-            "The metrics is aggregated with other sources like threat intelligence or incident management",
+            "The metrics are aggregated with other sources like threat intelligence or incident management",
             "You derived at least one strategic activity from the metrics in the last year"
          ],
          "Do you review the application architecture for key security objectives on an ad-hoc basis?":[
@@ -303,7 +304,7 @@ const question_desc = ()=>{
          "Do you review the application architecture for mitigations of typical threats on an ad-hoc basis?":[
             "You have an agreed upon model of the overall software architecture",
             "Security savvy staff conduct the review",
-            "You consider different types of threats, including insider and data-related one"
+            "You consider different types of threats, including insider and data-related ones"
          ],
          "Do you regularly review the security mechanisms of your architecture?":[
             "You review compliance with internal and external requirements",
@@ -313,7 +314,7 @@ const question_desc = ()=>{
          ],
          "Do you regularly evaluate the threats to your architecture?":[
             "You systematically review each threat identified in the Threat Assessment",
-            "Trained or experienced people lead review exercise",
+            "Trained or experienced people lead the review exercise",
             "You identify mitigating design-level features for each identified threat",
             "You log unhandled threats as defects"
          ],
@@ -348,7 +349,7 @@ const question_desc = ()=>{
             "You capture identified weaknesses as security requirements"
          ],
          "Do you automatically test applications for security regressions?":[
-            "You consistently write tests for all identified bugs (possibly exceeding a pre-defined severity threshhold)",
+            "You consistently write tests for all identified bugs (possibly exceeding a pre-defined severity threshold)",
             "You collect security tests in a test suite that is part of the existing unit testing framework"
          ],
          "Do you perform denial of service and security stress testing?":[
@@ -367,14 +368,14 @@ const question_desc = ()=>{
          ],
          "Do you customize the automated security tools to your applications and technology stacks?":[
             "You tune and select tool features which match your application or technology stack",
-            "You minimize false positives by silencing or automatically filter irrelevant warnings or low probability findings",
-            "You minimize false negatives by leverage tool extensions or DSLs to customize tools for your application or organizational standards"
+            "You minimize false positives by silencing or automatically filtering irrelevant warnings or low-probability findings",
+            "You minimize false negatives by leveraging tool extensions or DSLs to customize tools for your application or organizational standards"
          ],
          "Do you perform penetration testing for your applications at regular intervals?":[
             "Penetration testing uses application-specific security test cases to evaluate security",
             "Penetration testing looks for both technical and logical issues in the application",
             "Stakeholders review the test results and handle them in accordance with the organization's risk management",
-            "Qualified personnnel performs penetration testing"
+            "Qualified personnel perform penetration testing"
          ],
          "Do you integrate automated security testing into the build and deploy process?":[
             "Management and business stakeholders track and review test results throughout the development cycle",
@@ -403,7 +404,7 @@ const question_desc = ()=>{
          ],
          "Do you use a repeatable process for incident handling?":[
             "You have an agreed upon incident classification",
-            "The process considers Root Case Analysis for high severity incidents",
+            "The process considers Root Cause Analysis for high severity incidents",
             "Employees responsible for incident response are trained in this process",
             "Forensic analysis tooling is available"
          ],
@@ -442,7 +443,7 @@ const question_desc = ()=>{
          ],
          "Do you regularly evaluate components and review patch level status?":[
             "You update the list with components and versions",
-            "You identify and update missing updates according to existing SLA",
+            "You identify and apply missing updates according to the existing SLA",
             "You review and update the process based on feedback from the people who perform patching"
          ],
          "Do you protect and handle information according to protection requirements for data stored and processed on each application?":[

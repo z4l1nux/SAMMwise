@@ -62,7 +62,7 @@ const reqtest = () => {return ({
         "type": "radiogroup",
         "id": "35413be30d9f415dbde45edbe3b17f31",
         "title": "Do you automatically test applications for security regressions?",
-        "description": "You consistently write tests for all identified bugs (possibly exceeding a pre-defined severity threshhold)",
+        "description": "You consistently write tests for all identified bugs (possibly exceeding a pre-defined severity threshold)",
         "choices": [
           {
             "value": 0,

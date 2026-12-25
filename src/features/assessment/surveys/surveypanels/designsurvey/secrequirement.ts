@@ -34,7 +34,7 @@ const secrequirement = () => {return ({
         "type": "radiogroup",
         "id": "2d458a65858c48af94f25f9858bd8ed7",
         "title": "Do you define, structure, and include prioritization in the artifacts of the security requirements gathering process?",
-        "description": "Security requirements take into consideration domain specific knowledge when applying policies and guidance to product development",
+        "description": "Security requirements take into consideration domain-specific knowledge when applying policies and guidance to product development",
         "choices": [
           {
             "value": 0,
@@ -146,7 +146,7 @@ const secrequirement = () => {return ({
         "type": "radiogroup",
         "id": "497753e656514aa6bdf3030bebcb3fbe",
         "title": "Are vendors aligned with standard security controls and software development tools and processes that the organization utilizes?",
-        "description": "The vendor has a secure SDLC that includes secure build, secure deployment, defect management, and incident management that align with those used in your organization",
+        "description": "The vendor has a secure SDLC that includes secure build, secure deployment, defect management, and incident management, meets the security expectations of your organization, and is able to demonstrate operating effectiveness of practices.",
         "choices": [
           {
             "value": 0,

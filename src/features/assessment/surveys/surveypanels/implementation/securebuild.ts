@@ -89,7 +89,7 @@ const securebuild = () => {return ({
       {
         "type": "radiogroup",
         "id": "1e28b82cc3ba4e4ea2552746e17c25af",
-        "title": "Do you have solid knowledge about dependencies you're relying on?",
+        "title": "Do you have solid knowledge of the dependencies you rely on?",
         "description": "You have a current bill of materials (BOM) for every application",
         "choices": [
           {
@@ -117,7 +117,7 @@ const securebuild = () => {return ({
       {
         "type": "radiogroup",
         "id": "ef798e60155d453186364c94a8f8935d",
-        "title": "Do you handle 3rd party dependency risk by a formal process?",
+        "title": "Do you handle third-party dependency risk through a formal process?",
         "description": "You keep a list of approved dependencies that meet predefined criteria",
         "choices": [
           {
@@ -145,7 +145,7 @@ const securebuild = () => {return ({
       {
         "type": "radiogroup",
         "id": "418e98e2939546e69a24d0c3c4c8d217",
-        "title": "Do you prevent build of software if it's affected by vulnerabilities in dependencies?",
+        "title": "Do you prevent the build of software if it is affected by vulnerabilities in dependencies?",
         "description": "Your build system is connected to a system for tracking 3rd party dependency risk, causing build to fail unless the vulnerability is evaluated to be a false positive or the risk is explicitly accepted",
         "choices": [
           {

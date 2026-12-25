@@ -5,6 +5,7 @@
 import type { ScorePayload, PreviousPayload } from '../../types';
 import type { GapSummary } from '../maturity/gapAnalysis';
 import { topGaps } from '../maturity/gapAnalysis';
+import { SAMM_VERSION } from '../assessment/sammVersion';
 
 const PRACTICE_DESCRIPTIONS: Record<string, string> = {
     'Strategy and Metrics':    'Defining security strategy, goals, and metrics to measure progress.',
@@ -93,7 +94,7 @@ ${gapLines || '  • (current scores already meet or exceed every target)'}
 `;
     }
 
-    return `You are an expert OWASP SAMM (Software Assurance Maturity Model) security advisor.
+    return `You are an expert OWASP SAMM (Software Assurance Maturity Model) security advisor. The assessment uses the SAMM ${SAMM_VERSION} questionnaire.
 ${lang}
 
 Analyze the following SAMM assessment results${projectLine ? ` for "${projectLine}"` : ''} and provide:

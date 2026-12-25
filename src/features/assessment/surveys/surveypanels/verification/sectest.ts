@@ -161,12 +161,12 @@ const sectest = () => {return ({
           {
             "value": 0.5,
             "weight": 1,
-            "text": "Yes, we we improve it at regular times"
+            "text": "Yes, we improve it regularly"
           },
           {
             "value": 1,
             "weight": 1,
-            "text": "Yes, we improve it at least annually"
+            "text": "Yes, we improve it continuously"
           }
         ]
       }

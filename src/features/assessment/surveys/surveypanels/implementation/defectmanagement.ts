@@ -62,7 +62,7 @@ const defectmanagement = () => {return ({
         "type": "radiogroup",
         "id": "6b5eac7b9e2f49e2a2cda600ef70ad99",
         "title": "Do you enforce SLAs for fixing security defects?",
-        "description": "You automatically alert of SLA breaches and transfer respective defects to the risk management process",
+        "description": "You automatically generate alerts for SLA breaches and transfer respective defects to the risk management process",
         "choices": [
           {
             "value": 0,
@@ -89,8 +89,8 @@ const defectmanagement = () => {return ({
       {
         "type": "radiogroup",
         "id": "29df0959af8f403383c8ad01a0f3c478",
-        "title": "Do you use basic metrics about recorded security defects to carry out quick win improvement activities?",
-        "description": "You analyzed your recorded metrics at least once in the last year",
+        "title": "Do you use basic metrics about recorded security defects to carry out quick-win improvement activities?",
+        "description": "You have analyzed your recorded metrics at least once in the last year",
         "choices": [
           {
             "value": 0,
@@ -145,8 +145,8 @@ const defectmanagement = () => {return ({
       {
         "type": "radiogroup",
         "id": "0247b5b573b843609fdff791a1cc7c1b",
-        "title": "Do you regularly evaluate the effectiveness of your security metrics so that its input helps drive your security strategy?",
-        "description": "You have analyzed the effectivenss of the security metrics at least once in the last year",
+        "title": "Do you regularly evaluate the effectiveness of your security metrics so that their input helps drive your security strategy?",
+        "description": "You have analyzed the effectiveness of the security metrics at least once in the last year",
         "choices": [
           {
             "value": 0,

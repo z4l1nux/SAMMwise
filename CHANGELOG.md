@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-12-25
+- feat(assessment)!: update the questionnaire to **OWASP SAMM 2.2.0** — question titles, first quality criteria, quality lists and answer options now match the official model (`owaspsamm/core` tag `v2.2.0`). The model structure is unchanged from 2.1.0 (15 practices, 90 questions, same ids), so saved reports still load and score the same: answers are keyed by question position
+- feat(assessment)!: **answer wording changed for 9 questions** (G-SM-2-A, G-SM-3-A, G-SM-3-B, G-PC-3-A, G-PC-3-B, D-TA-3-A, D-TA-3-B, V-ST-3-B, O-OM-3-A): in the eight frequency questions the best answer (1.0) moved from "…at least annually" to "…continuously", the middle ones to "regularly" and the lowest to "ad-hoc"; in G-SM-2-A the answer "we review it annually" became "we have a plan that can be used for decision making". Values (0 / 0.25 / 0.5 / 1) and scoring code are unchanged, but a yearly cadence may now fit "regularly" (0.5) rather than the top answer, so re-answering can score lower; re-answer these questions for a like-for-like comparison
+- feat(assessment): saved and exported assessment JSON carry `"SAMM Version": "2.2.0"` (informational; files without it still load); the AI analysis prompt names the model version
+- fix(assessment): question 73 (`Do you analyze log data for security incidents periodically?`) carried the id of an Environment Management question; it now has its own official id
+- fix(i18n): the `Environmental Management` panel is now `Environment Management` (as in the model, the calculator and the catalogue), so its title is translated in Portuguese; also fixes a mojibake in one description
+- chore(i18n): removed 12 Portuguese translation entries that no question used
+- test: +16 tests pin the app to a fixture of the official 2.2.0 text (ids, titles, criteria, answers, order), check Portuguese coverage and stale keys, positional scoring and the version stamp (168 → 184)
+- docs: SDSD spec `specs/2026-12-25-samm-2-2-0/`; the practice **Security Architecture** keeps its name (the model says *Secure Architecture*) because the name keys saved targets and action plans
+- note: `npm run typecheck` needs `tsgo` and `npm run lint` needs `eslint-plugin-prettier`; neither is installed (not changed here), types were checked with `tsc --noEmit`
+
 ## 2026-11-27
 - fix(security): update vulnerable PostCSS, glob, minimatch, and zod dependency resolutions
 - fix(ci): stabilize Semgrep on Python 3.12 with one worker and pin workflow actions to immutable SHAs
