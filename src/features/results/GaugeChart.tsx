@@ -6,6 +6,13 @@ import {
   Tooltip,
   Legend
 } from 'chart.js';
+import {
+  GAUGE_BAND_COLORS,
+  GAUGE_TEXT_COLOR,
+  GAUGE_TRACK_COLOR,
+  buildGaugeData,
+  clampPercent,
+} from './gaugeData';
 
 ChartJS.register(ArcElement, Tooltip, Legend);
 
@@ -13,6 +20,7 @@ interface GaugeChartProps {
   percent: number | string;
   nrOfLevels?: number;
   colors?: string[];
+  trackColor?: string;
   textColor?: string;
   className?: string;
   id?: string;
@@ -21,42 +29,18 @@ interface GaugeChartProps {
 const GaugeChart: React.FC<GaugeChartProps> = ({
   percent,
   nrOfLevels = 4,
-  colors = ["#ff6384", "#ff9f40", "#ffcd56", "#4bc0c0"],
-  textColor = "#000000",
+  colors = GAUGE_BAND_COLORS,
+  trackColor = GAUGE_TRACK_COLOR,
+  textColor = GAUGE_TEXT_COLOR,
   className = "",
 }) => {
-  const percentValue = typeof percent === 'number' ? percent : parseFloat(percent as string) || 0;
-  const angle = Math.min(Math.max(percentValue, 0), 1) * 180 - 90;
-
-  const scorePercentage = percentValue * 100;
-  const filledSections = Math.floor(scorePercentage / 25);
-  const remainingPercentage = scorePercentage % 25;
-
-  const dataArray: number[] = [];
-  const backgroundColors: string[] = [];
-
-  for (let i = 0; i < filledSections; i++) {
-    dataArray.push(25);
-    backgroundColors.push(colors[i]);
-  }
-
-  if (remainingPercentage > 0 && filledSections < 4) {
-    dataArray.push(remainingPercentage);
-    backgroundColors.push(colors[filledSections]);
-  }
-
-  for (let i = filledSections + (remainingPercentage > 0 ? 1 : 0); i < 4; i++) {
-    dataArray.push(0);
-    backgroundColors.push(colors[i]);
-  }
-
-  dataArray.push(100);
-  backgroundColors.push('transparent');
+  const percentValue = clampPercent(percent);
+  const { values, colors: sliceColors } = buildGaugeData(percentValue, colors, trackColor);
 
   const data = {
     datasets: [{
-      data: dataArray,
-      backgroundColor: backgroundColors,
+      data: values,
+      backgroundColor: sliceColors,
       borderWidth: 0,
       circumference: 180,
       rotation: 270,

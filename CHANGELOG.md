@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-25
+- fix(results): the overall score gauge drew the wrong arc (the unfilled part was a fixed slice of 100, so 46% drew about 57° of the half circle instead of 83°, and a perfect score only a quarter circle) and showed its "46% / 1.37/3" text in black on the dark card; the arc now matches the score, the unfilled part is drawn as a faint track and the text is light (+37 tests; README screenshot of the results page recaptured)
 - docs: add 11 application screenshots to the README (home, assessment in English and Portuguese, the results sections, targets, action plans, AI settings), captured from the production build with fictional "ACME Corp" data
 - docs: the README said the app opens on port 3500 and mapped 3500 in `docker run`; the `dev` and `start` scripts, the Dockerfile and `docker-compose.yml` all use 3600
 - chore(brand): remove the OWASP logo and wordmark (navbar, footer, README), "© … OWASP Foundation", "Made with ❤️ by the OWASP Community" and the "OWASP Slack" link; the licence badge now points to this repository; the home badge reads "Software Assurance Maturity Model" and the subtitle/description "SAMM Assessment Tool" (EN and PT). "OWASP SAMM" still names the model that is assessed, and the footer and README credit the questionnaire text (CC BY-SA 4.0). `LICENSE` and the Datacom copyright line are untouched. Deleted `public/logo.png` and `public/Footer.png`; +10 tests (185 → 195); spec `specs/2026-12-25-remove-owasp-branding/`

@@ -336,7 +336,6 @@ const Results = () => {
                             id="gauge-chart2"
                             nrOfLevels={4}
                             percent={scoreData.percent}
-                            textColor="#000000"
                             colors={['#ff6384', '#ff9f40', '#ffcd56', '#4bc0c0']}
                             className="gauge"
                         />
