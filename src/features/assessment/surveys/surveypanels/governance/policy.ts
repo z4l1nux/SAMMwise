@@ -6,7 +6,7 @@ const policy = () => {return ({
         "type": "radiogroup",
         "id": "d15bfcd426d24a43b9417a0464b3af44",
         "title": "Do you have and apply a common set of policies and standards throughout your organization?",
-        "description": "You have adapted existing standards appropriate for the organizationâ€™s industry to account for domain-specific considerations",
+        "description": "You have adapted existing standards appropriate for the organization’s industry to account for domain-specific considerations",
         "choices": [
           {
             "value": 0,
@@ -82,7 +82,7 @@ const policy = () => {return ({
           {
             "value": 1,
             "weight": 1,
-            "text": "Yes, we report at least annually"
+            "text": "Yes, we report continuously"
           }
         ]
       },
@@ -166,7 +166,7 @@ const policy = () => {return ({
           {
             "value": 1,
             "weight": 1,
-            "text": "Yes, we report at least annually"
+            "text": "Yes, we report continuously"
           }
         ]
       }

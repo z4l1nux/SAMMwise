@@ -28,25 +28,24 @@ export const surveyTranslationsPT = {
   // Common choice options
   choices: {
     "No": "Não",
-    "Yes": "Sim",
     "Yes, some of them": "Sim, para alguns deles",
     "Yes, at least half of them": "Sim, para pelo menos metade deles",
     "Yes, most or all of them": "Sim, para a maioria ou todos",
     "Yes, for some applications": "Sim, para algumas aplicações",
     "Yes, for at least half of the applications": "Sim, para pelo menos metade das aplicações",
     "Yes, for most or all of the applications": "Sim, para a maioria ou todas as aplicações",
-    "Yes, sporadically": "Sim, esporadicamente",
-    "Yes, upon change of the application": "Sim, mediante mudança da aplicação",
-    "Yes, at least annually": "Sim, pelo menos anualmente",
+    "Yes, but we do it ad-hoc": "Sim, mas fazemos de forma ad-hoc",
+    "Yes, we do it regularly": "Sim, fazemos regularmente",
+    "Yes, we do it continuously": "Sim, fazemos continuamente",
     "Yes, it covers general risks": "Sim, cobre riscos gerais",
     "Yes, it covers organization-specific risks": "Sim, cobre riscos específicos da organização",
     "Yes, it covers risks and opportunities": "Sim, cobre riscos e oportunidades",
-    "Yes, we review it annually": "Sim, revisamos anualmente",
+    "Yes, we have a plan that can be used for decision making": "Sim, temos um plano que pode ser usado para a tomada de decisões",
     "Yes, we consult the plan before making significant decisions": "Sim, consultamos o plano antes de tomar decisões significativas",
     "Yes, we consult the plan often, and it is aligned with our application security strategy": "Sim, consultamos o plano frequentemente, e está alinhado com nossa estratégia de segurança de aplicações",
     "Yes, but review is ad-hoc": "Sim, mas a revisão é ad-hoc",
-    "Yes, we review it at regular times": "Sim, revisamos em tempos regulares",
-    "Yes, we review it at least annually": "Sim, revisamos pelo menos anualmente",
+    "Yes, we review it regularly": "Sim, revisamos regularmente",
+    "Yes, we review it continuously": "Sim, revisamos continuamente",
     "Yes, for one metrics category": "Sim, para uma categoria de métricas",
     "Yes, for two metrics categories": "Sim, para duas categorias de métricas",
     "Yes, for all three metrics categories": "Sim, para todas as três categorias de métricas",
@@ -58,7 +57,7 @@ export const surveyTranslationsPT = {
     "Yes, most or all of the content": "Sim, a maioria ou todo o conteúdo",
     "Yes, but reporting is ad-hoc": "Sim, mas os relatórios são ad-hoc",
     "Yes, we report at regular times": "Sim, relatamos em tempos regulares",
-    "Yes, we report at least annually": "Sim, relatamos pelo menos anualmente",
+    "Yes, we report continuously": "Sim, relatamos continuamente",
     "Yes, for some obligations": "Sim, para algumas obrigações",
     "Yes, for at least half of the obligations": "Sim, para pelo menos metade das obrigações",
     "Yes, for most or all of the obligations": "Sim, para a maioria ou todas as obrigações",
@@ -89,9 +88,6 @@ export const surveyTranslationsPT = {
     "Yes, for some of our data": "Sim, para alguns de nossos dados",
     "Yes, for at least half of our data": "Sim, para pelo menos metade de nossos dados",
     "Yes, for most or all of our data": "Sim, para a maioria ou todos os nossos dados",
-    "Yes, we do it when requested": "Sim, fazemos quando solicitado",
-    "Yes, we do it every few years": "Sim, fazemos a cada poucos anos",
-    "Yes, we do it at least annually": "Sim, fazemos pelo menos anualmente",
     "Yes, for some of the assets": "Sim, para alguns dos ativos",
     "Yes, for at least half of the assets": "Sim, para pelo menos metade dos ativos",
     "Yes, for most or all of the assets": "Sim, para a maioria ou todos os ativos",
@@ -99,18 +95,18 @@ export const surveyTranslationsPT = {
     "Yes, at least half of it": "Sim, pelo menos metade disso",
     "Yes, most or all of it": "Sim, a maioria ou tudo disso",
     "Yes, but we improve it ad-hoc": "Sim, mas melhoramos de forma ad-hoc",
-    "Yes, we we improve it at regular times": "Sim, melhoramos em tempos regulares",
-    "Yes, we improve it at least annually": "Sim, melhoramos pelo menos anualmente"
+    "Yes, we improve it regularly": "Sim, melhoramos regularmente",
+    "Yes, we improve it continuously": "Sim, melhoramos continuamente"
   },
   
   // Questions translations
   questions: {
     // GOVERNANCE - Strategy and Metrics
-    "Do you understand the enterprise-wide risk appetite for your applications ?": "Você entende o apetite de risco em toda a empresa para suas aplicações?",
+    "Do you understand the enterprise-wide risk appetite for your applications?": "Você entende o apetite de risco em toda a empresa para suas aplicações?",
     "Do you have a strategic plan for application security and use it to make decisions?": "Você tem um plano estratégico para segurança de aplicações e o usa para tomar decisões?",
     "Do you regularly review and update the Strategic Plan for Application Security?": "Você revisa e atualiza regularmente o Plano Estratégico de Segurança de Aplicações?",
     "Do you use a set of metrics to measure the effectiveness and efficiency of the application security program across applications?": "Você usa um conjunto de métricas para medir a eficácia e eficiência do programa de segurança de aplicações?",
-    "Did you define Key Perfomance Indicators (KPI) from available application security metrics?": "Você definiu Indicadores-Chave de Desempenho (KPI) a partir das métricas de segurança de aplicações disponíveis?",
+    "Have you defined Key Performance Indicators (KPIs) from available application security metrics?": "Você definiu Indicadores-Chave de Desempenho (KPIs) a partir das métricas de segurança de aplicações disponíveis?",
     "Do you update the Application Security strategy and roadmap based on application security metrics and KPIs?": "Você atualiza a estratégia e roteiro de Segurança de Aplicações com base em métricas e KPIs de segurança?",
     
     // GOVERNANCE - Policy and Compliance
@@ -134,7 +130,7 @@ export const surveyTranslationsPT = {
     "Do you use centralized and quantified application risk profiles to evaluate business risk?": "Você usa perfis de risco de aplicação centralizados e quantificados para avaliar o risco de negócio?",
     "Do you regularly review and update the risk profiles for your applications?": "Você revisa e atualiza regularmente os perfis de risco de suas aplicações?",
     "Do you identify and manage architectural design flaws with threat modeling?": "Você identifica e gerencia falhas no design arquitetural com modelagem de ameaças?",
-    "Do you use a standard methodology, aligned on your application risk levels?": "Você usa uma metodologia padrão, alinhada aos níveis de risco de suas aplicações?",
+    "Do you use a standard methodology, aligned with your application risk levels?": "Você usa uma metodologia padrão, alinhada aos níveis de risco de suas aplicações?",
     "Do you regularly review and update the threat modeling methodology for your applications?": "Você revisa e atualiza regularmente a metodologia de modelagem de ameaças para suas aplicações?",
     
     // DESIGN - Security Requirements
@@ -157,13 +153,9 @@ export const surveyTranslationsPT = {
     "Is your full build process formally described?": "Seu processo completo de build está formalmente descrito?",
     "Is the build process fully automated?": "O processo de build é totalmente automatizado?",
     "Do you enforce automated security checks in your build processes?": "Você aplica verificações de segurança automatizadas em seus processos de build?",
-    "Do you have solid knowledge about dependencies you're relying on?": "Você tem conhecimento sólido sobre as dependências das quais está confiando?",
-    "Do you handle 3rd party dependency risk by a formal process?": "Você gerencia o risco de dependências de terceiros por meio de um processo formal?",
-    "Do you prevent build of software if it's affected by vulnerabilities in dependencies?": "Você impede o build de software se ele for afetado por vulnerabilidades em dependências?",
-    "Do you consistently enforce the full use of automation in builds, and eliminate manual builds?": "Você aplica consistentemente o uso completo de automação em builds e elimina builds manuais?",
-    "Do you maintain a build pipeline hardened according to available security best practices?": "Você mantém um pipeline de build fortalecido de acordo com as melhores práticas de segurança disponíveis?",
-    "Does your software development workflow includes security checks?": "Seu fluxo de trabalho de desenvolvimento de software inclui verificações de segurança?",
-    "Do you consistently enforce the full set of security checks, to enforce minimum security quality thresholds?": "Você aplica consistentemente o conjunto completo de verificações de segurança para garantir limites mínimos de qualidade de segurança?",
+    "Do you have solid knowledge of the dependencies you rely on?": "Você tem conhecimento sólido das dependências das quais depende?",
+    "Do you handle third-party dependency risk through a formal process?": "Você gerencia o risco de dependências de terceiros por meio de um processo formal?",
+    "Do you prevent the build of software if it is affected by vulnerabilities in dependencies?": "Você impede o build de software se ele for afetado por vulnerabilidades em dependências?",
     
     // IMPLEMENTATION - Secure Deployment
     "Do you use repeatable deployment processes?": "Você usa processos de implantação repetíveis?",
@@ -177,9 +169,9 @@ export const surveyTranslationsPT = {
     "Do you track all known security defects in accessible locations?": "Você rastreia todos os defeitos de segurança conhecidos em locais acessíveis?",
     "Do you keep an overview of the state of security defects across the organization?": "Você mantém uma visão geral do estado dos defeitos de segurança em toda a organização?",
     "Do you enforce SLAs for fixing security defects?": "Você aplica SLAs para corrigir defeitos de segurança?",
-    "Do you use basic metrics about recorded security defects to carry out quick win improvement activities?": "Você usa métricas básicas sobre defeitos de segurança registrados para realizar atividades de melhoria rápida?",
+    "Do you use basic metrics about recorded security defects to carry out quick-win improvement activities?": "Você usa métricas básicas sobre defeitos de segurança registrados para realizar atividades de melhoria rápida?",
     "Do you improve your security assurance program upon standardized metrics?": "Você melhora seu programa de garantia de segurança com base em métricas padronizadas?",
-    "Do you regularly evaluate the effectiveness of your security metrics so that its input helps drive your security strategy?": "Você avalia regularmente a eficácia de suas métricas de segurança para que sua entrada ajude a impulsionar sua estratégia de segurança?",
+    "Do you regularly evaluate the effectiveness of your security metrics so that their input helps drive your security strategy?": "Você avalia regularmente a eficácia de suas métricas de segurança para que sua entrada ajude a impulsionar sua estratégia de segurança?",
     
     // VERIFICATION - Architecture Assessment
     "Do you review the application architecture for key security objectives on an ad-hoc basis?": "Você revisa a arquitetura da aplicação quanto a objetivos-chave de segurança de forma ad-hoc?",
@@ -242,11 +234,11 @@ export const surveyTranslationsPT = {
     "The plan reflects the organization's business priorities and risk appetite": "O plano reflete as prioridades de negócio e apetite de risco da organização",
     "You review and update the plan in response to significant changes in the business environment, the organization, or its risk appetite": "Você revisa e atualiza o plano em resposta a mudanças significativas no ambiente de negócios, na organização ou em seu apetite de risco",
     "You document each metric, including a description of the sources, measurement coverage, and guidance on how to use it to explain application security trends": "Você documenta cada métrica, incluindo uma descrição das fontes, cobertura de medição e orientação sobre como usá-la para explicar tendências de segurança de aplicações",
-    "You defined KPIs after gathering enough information to establish realistic objectives": "Você definiu KPIs após reunir informações suficientes para estabelecer objetivos realistas",
+    "You define KPIs after gathering enough information to establish realistic objectives": "Você define KPIs após reunir informações suficientes para estabelecer objetivos realistas",
     "You review KPIs at least yearly for their efficiency and effectiveness": "Você revisa os KPIs pelo menos anualmente quanto à sua eficiência e eficácia",
     
     // GOVERNANCE - Policy and Compliance
-    "You have adapted existing standards appropriate for the organizationâ€™s industry to account for domain-specific considerations": "Você adaptou padrões existentes apropriados para a indústria da organização para considerar considerações específicas do domínio",
+    "You have adapted existing standards appropriate for the organization’s industry to account for domain-specific considerations": "Você adaptou padrões existentes apropriados para a indústria da organização para considerar considerações específicas do domínio",
     "You create verification checklists and test scripts where applicable, aligned with the policy's requirements and the implementation guidance in the associated standards": "Você cria listas de verificação e scripts de teste quando aplicável, alinhados com os requisitos da política e a orientação de implementação nos padrões associados",
     "You have procedures (automated, if possible) to regularly generate compliance reports": "Você tem procedimentos (automatizados, se possível) para gerar regularmente relatórios de conformidade",
     "You have identified all sources of external compliance obligations": "Você identificou todas as fontes de obrigações de conformidade externa",
@@ -267,21 +259,21 @@ export const surveyTranslationsPT = {
     "The organizational risk standard considers historical feedback to improve the evaluation method": "O padrão de risco organizacional considera feedback histórico para melhorar o método de avaliação",
     "You perform threat modeling for high-risk applications": "Você realiza modelagem de ameaças para aplicações de alto risco",
     "You train your architects, security champions, and other stakeholders on how to do practical threat modeling": "Você treina seus arquitetos, campeões de segurança e outras partes interessadas sobre como fazer modelagem prática de ameaças",
-    "The threat model methodology considers historical feedback for improvement": "A metodologia de modelagem de ameaças considera feedback histórico para melhoria",
+    "The threat modeling methodology considers historical feedback for improvement": "A metodologia de modelagem de ameaças considera feedback histórico para melhoria",
     
     // DESIGN - Security Requirements
     "Teams derive security requirements from functional requirements and customer or organization concerns": "As equipes derivam requisitos de segurança de requisitos funcionais e preocupações do cliente ou da organização",
-    "Security requirements take into consideration domain specific knowledge when applying policies and guidance to product development": "Os requisitos de segurança levam em consideração o conhecimento específico do domínio ao aplicar políticas e orientação ao desenvolvimento de produtos",
+    "Security requirements take into consideration domain-specific knowledge when applying policies and guidance to product development": "Os requisitos de segurança levam em consideração o conhecimento específico do domínio ao aplicar políticas e orientação ao desenvolvimento de produtos",
     "A security requirements framework is available for project teams": "Uma estrutura de requisitos de segurança está disponível para as equipes de projeto",
     "You consider including specific security requirements, activities, and processes when creating third-party agreements": "Você considera incluir requisitos, atividades e processos de segurança específicos ao criar acordos com terceiros",
     "You discuss security requirements with the vendor when creating vendor agreements": "Você discute requisitos de segurança com o fornecedor ao criar acordos de fornecedor",
-    "The vendor has a secure SDLC that includes secure build, secure deployment, defect management, and incident management that align with those used in your organization": "O fornecedor tem um SDLC seguro que inclui build seguro, implantação segura, gerenciamento de defeitos e gerenciamento de incidentes que se alinham com os usados em sua organização",
+    "The vendor has a secure SDLC that includes secure build, secure deployment, defect management, and incident management, meets the security expectations of your organization, and is able to demonstrate operating effectiveness of practices.": "O fornecedor tem um SDLC seguro que inclui build seguro, implantação segura, gerenciamento de defeitos e gerenciamento de incidentes, atende às expectativas de segurança de sua organização e é capaz de demonstrar a eficácia operacional das práticas.",
     
     // DESIGN - Security Architecture
     "You have an agreed upon checklist of security principles": "Você tem uma lista de verificação acordada de princípios de segurança",
     "You have a documented list of reusable security services, available to relevant stakeholders": "Você tem uma lista documentada de serviços de segurança reutilizáveis, disponível para partes interessadas relevantes",
     "You have one or more approved reference architectures documented and available to stakeholders": "Você tem uma ou mais arquiteturas de referência aprovadas documentadas e disponíveis para as partes interessadas",
-    "You have a list of the most important technologies used in or in support of each application": "Você tem uma lista das tecnologias mais importantes usadas em ou em suporte a cada aplicação",
+    "You have a list of the most important technologies used in, or in support of, each application": "Você tem uma lista das tecnologias mais importantes usadas em ou em suporte a cada aplicação",
     "The list is based on technologies used in the software portfolio": "A lista é baseada em tecnologias usadas no portfólio de software",
     "You monitor applications regularly for the correct use of the recommended technologies": "Você monitora aplicações regularmente para o uso correto das tecnologias recomendadas",
     
@@ -292,13 +284,6 @@ export const surveyTranslationsPT = {
     "You have a current bill of materials (BOM) for every application": "Você tem uma lista de materiais (BOM) atual para cada aplicação",
     "You keep a list of approved dependencies that meet predefined criteria": "Você mantém uma lista de dependências aprovadas que atendem a critérios predefinidos",
     "Your build system is connected to a system for tracking 3rd party dependency risk, causing build to fail unless the vulnerability is evaluated to be a false positive or the risk is explicitly accepted": "Seu sistema de build está conectado a um sistema para rastrear o risco de dependências de terceiros, fazendo o build falhar a menos que a vulnerabilidade seja avaliada como falso positivo ou o risco seja explicitamente aceito",
-    "Regular builds include a minimum level of automation": "Builds regulares incluem um nível mínimo de automação",
-    "Hardening of the build pipelines themselves protects against their compromise": "O fortalecimento dos pipelines de build em si protege contra seu comprometimento",
-    "Hardening of the build pipelines is a shared responsibility and periodically reviewed": "O fortalecimento dos pipelines de build é uma responsabilidade compartilhada e periodicamente revisada",
-    "You verify application versions for known security issues": "Você verifica as versões da aplicação em busca de problemas de segurança conhecidos",
-    "Security testing tools are integrated into the build process": "Ferramentas de teste de segurança estão integradas ao processo de build",
-    "You consistently use security testing tools throughout your organization": "Você usa consistentemente ferramentas de teste de segurança em toda a sua organização",
-    "Quality gates define software readiness for deployment and publication": "Portões de qualidade definem a prontidão do software para implantação e publicação",
     
     // IMPLEMENTATION - Secure Deployment
     "You have enough information to run the deployment processes": "Você tem informação suficiente para executar os processos de implantação",
@@ -311,10 +296,10 @@ export const surveyTranslationsPT = {
     // IMPLEMENTATION - Defect Management
     "You can easily get an overview of all security defects impacting one application": "Você pode facilmente obter uma visão geral de todos os defeitos de segurança que afetam uma aplicação",
     "A single severity scheme is applied to all defects across the organization": "Um único esquema de severidade é aplicado a todos os defeitos em toda a organização",
-    "You automatically alert of SLA breaches and transfer respective defects to the risk management process": "Você alerta automaticamente sobre violações de SLA e transfere os respectivos defeitos para o processo de gerenciamento de risco",
-    "You analyzed your recorded metrics at least once in the last year": "Você analisou suas métricas registradas pelo menos uma vez no último ano",
+    "You automatically generate alerts for SLA breaches and transfer respective defects to the risk management process": "Você gera alertas automaticamente para violações de SLA e transfere os respectivos defeitos para o processo de gerenciamento de risco",
+    "You have analyzed your recorded metrics at least once in the last year": "Você analisou suas métricas registradas pelo menos uma vez no último ano",
     "You document metrics for defect classification and categorization and keep them up to date": "Você documenta métricas para classificação e categorização de defeitos e as mantém atualizadas",
-    "You have analyzed the effectivenss of the security metrics at least once in the last year": "Você analisou a eficácia das métricas de segurança pelo menos uma vez no último ano",
+    "You have analyzed the effectiveness of the security metrics at least once in the last year": "Você analisou a eficácia das métricas de segurança pelo menos uma vez no último ano",
     
     // VERIFICATION - Architecture Assessment
     "You have an agreed upon model of the overall software architecture": "Você tem um modelo acordado da arquitetura geral de software",
@@ -326,7 +311,7 @@ export const surveyTranslationsPT = {
     // VERIFICATION - Requirements-driven Testing
     "Security testing at least verifies the implementation of authentication, access control, input validation, encoding and escaping data, and encryption controls": "Os testes de segurança pelo menos verificam a implementação de autenticação, controle de acesso, validação de entrada, codificação e escape de dados e controles de criptografia",
     "You tailor tests to each application and assert expected security functionality": "Você personaliza testes para cada aplicação e afirma a funcionalidade de segurança esperada",
-    "You consistently write tests for all identified bugs (possibly exceeding a pre-defined severity threshhold)": "Você escreve consistentemente testes para todos os bugs identificados (possivelmente excedendo um limite de severidade pré-definido)",
+    "You consistently write tests for all identified bugs (possibly exceeding a pre-defined severity threshold)": "Você escreve consistentemente testes para todos os bugs identificados (possivelmente excedendo um limite de severidade pré-definido)",
     "Testing covers most or all of the application's main input parameters": "Os testes cobrem a maioria ou todos os principais parâmetros de entrada da aplicação",
     "Important business functionality has corresponding abuse cases": "A funcionalidade de negócio importante tem casos de abuso correspondentes",
     "Stress tests target specific application resources (e.g. memory exhaustion by saving large amounts of data to a user session)": "Os testes de estresse visam recursos específicos da aplicação (por exemplo, esgotamento de memória ao salvar grandes quantidades de dados em uma sessão de usuário)",

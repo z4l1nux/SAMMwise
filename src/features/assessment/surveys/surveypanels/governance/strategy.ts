@@ -7,7 +7,7 @@ const strategy =()=>{
           name:"question1",
           "type": "radiogroup",
           "id": "64f49a28334e4a40a04e534225a941d2",
-          "title": "Do you understand the enterprise-wide risk appetite for your applications ?",
+          "title": "Do you understand the enterprise-wide risk appetite for your applications?",
           "description": "You capture the risk appetite of your organization's executive leadership",
           "choices": [
             {
@@ -46,7 +46,7 @@ const strategy =()=>{
             {
               "value": 0.25,
               "weight": 1,
-              "text": "Yes, we review it annually"
+              "text": "Yes, we have a plan that can be used for decision making"
             },
             {
               "value": 0.5,
@@ -79,12 +79,12 @@ const strategy =()=>{
             {
               "value": 0.5,
               "weight": 1,
-              "text": "Yes, we review it at regular times"
+              "text": "Yes, we review it regularly"
             },
             {
               "value": 1,
               "weight": 1,
-              "text": "Yes, we review it at least annually"
+              "text": "Yes, we review it continuously"
             }
           ]
         },
@@ -119,8 +119,8 @@ const strategy =()=>{
         {
           "type": "radiogroup",
           "id": "26f12b057f2b44f386d9af391383b590",
-          "title": "Did you define Key Perfomance Indicators (KPI) from available application security metrics?",
-          "description": "You defined KPIs after gathering enough information to establish realistic objectives",
+          "title": "Have you defined Key Performance Indicators (KPIs) from available application security metrics?",
+          "description": "You define KPIs after gathering enough information to establish realistic objectives",
           "choices": [
             {
               "value": 0,
@@ -163,12 +163,12 @@ const strategy =()=>{
             {
               "value": 0.5,
               "weight": 1,
-              "text": "Yes, we review it at regular times"
+              "text": "Yes, we review it regularly"
             },
             {
               "value": 1,
               "weight": 1,
-              "text": "Yes, we review it at least annually"
+              "text": "Yes, we review it continuously"
             }
           ]
         }

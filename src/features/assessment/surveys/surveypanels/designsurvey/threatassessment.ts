@@ -72,17 +72,17 @@ const threatassessment = () => {return ({
           {
             "value": 0.25,
             "weight": 1,
-            "text": "Yes, sporadically"
+            "text": "Yes, but we do it ad-hoc"
           },
           {
             "value": 0.5,
             "weight": 1,
-            "text": "Yes, upon change of the application"
+            "text": "Yes, we do it regularly"
           },
           {
             "value": 1,
             "weight": 1,
-            "text": "Yes, at least annually"
+            "text": "Yes, we do it continuously"
           }
         ]
       },
@@ -117,7 +117,7 @@ const threatassessment = () => {return ({
       {
         "type": "radiogroup",
         "id": "42cfabd13db34fd0b35e92af917eb1b8",
-        "title": "Do you use a standard methodology, aligned on your application risk levels?",
+        "title": "Do you use a standard methodology, aligned with your application risk levels?",
         "description": "You train your architects, security champions, and other stakeholders on how to do practical threat modeling",
         "choices": [
           {
@@ -146,7 +146,7 @@ const threatassessment = () => {return ({
         "type": "radiogroup",
         "id": "cd639e5458ca4f60be60bc9d47314648",
         "title": "Do you regularly review and update the threat modeling methodology for your applications?",
-        "description": "The threat model methodology considers historical feedback for improvement",
+        "description": "The threat modeling methodology considers historical feedback for improvement",
         "choices": [
           {
             "value": 0,
@@ -161,12 +161,12 @@ const threatassessment = () => {return ({
           {
             "value": 0.5,
             "weight": 1,
-            "text": "Yes, we review it at regular times"
+            "text": "Yes, we review it regularly"
           },
           {
             "value": 1,
             "weight": 1,
-            "text": "Yes, we review it at least annually"
+            "text": "Yes, we review it continuously"
           }
         ]
       }

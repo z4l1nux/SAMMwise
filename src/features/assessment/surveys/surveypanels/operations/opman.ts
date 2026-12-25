@@ -72,17 +72,17 @@ const opman = () => {return ({
           {
             "value": 0.25,
             "weight": 1,
-            "text": "Yes, we do it when requested"
+            "text": "Yes, but we do it ad-hoc"
           },
           {
             "value": 0.5,
             "weight": 1,
-            "text": "Yes, we do it every few years"
+            "text": "Yes, we do it regularly"
           },
           {
             "value": 1,
             "weight": 1,
-            "text": "Yes, we do it at least annually"
+            "text": "Yes, we do it continuously"
           }
         ]
       },

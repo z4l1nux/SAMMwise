@@ -71,6 +71,15 @@ Próxima fase a ser definida em sessão futura.
 - [x] +45 testes unitários (123 → 168); guard de drift do catálogo vs `assessmentCalculator`
 - [x] Spec `specs/2026-06-12-maturity-targets-gap-plans/`
 
+## Phase 11 — OWASP SAMM 2.2.0 ✅
+
+- [x] Questionário atualizado para o texto oficial do SAMM 2.2.0 (títulos, critérios, opções de resposta); estrutura e ids inalterados, respostas continuam por posição
+- [x] Tradução PT acompanhando; `Environment Management` com título traduzido
+- [x] `"SAMM Version": "2.2.0"` gravado nos JSON exportados e citado no prompt de IA
+- [x] Fixture do modelo oficial + 17 testes de fidelidade (168 → 185)
+- [x] Spec `specs/2026-12-25-samm-2-2-0/`
+- Decisão: a prática "Security Architecture" continua exibida com esse nome (o oficial é "Secure Architecture"), e targets/planos continuam indexados por "Security Architecture", "Requirements Testing" e "Operations Management" (as duas últimas são exibidas com os nomes oficiais); renomear as chaves exigiria migrar o `localStorage`
+
 ## Próximas Fases
 
 Definidas em sessão futura. Candidatas levantadas mas não priorizadas:

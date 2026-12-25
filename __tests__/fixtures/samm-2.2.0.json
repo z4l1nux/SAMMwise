@@ -1,0 +1,2289 @@
+{
+  "source": {
+    "repository": "https://github.com/owaspsamm/core",
+    "tag": "v2.2.0",
+    "commit": "21352e0fc79a6764abcd83a008690e32d2d5a3fe",
+    "files": "model/questions, model/answer_sets",
+    "note": "Texts copied verbatim from the official SAMM model. Questions are listed in SAMMwise order: for each practice, stream A levels 1-3, then stream B levels 1-3."
+  },
+  "version": "2.2.0",
+  "practices": [
+    {
+      "code": "G-SM",
+      "panel": "Strategy and Metrics",
+      "officialName": "Strategy and Metrics",
+      "businessFunction": "Governance"
+    },
+    {
+      "code": "G-PC",
+      "panel": "Policy and Compliance",
+      "officialName": "Policy and Compliance",
+      "businessFunction": "Governance"
+    },
+    {
+      "code": "G-EG",
+      "panel": "Education and Guidance",
+      "officialName": "Education and Guidance",
+      "businessFunction": "Governance"
+    },
+    {
+      "code": "D-TA",
+      "panel": "Threat Assessment",
+      "officialName": "Threat Assessment",
+      "businessFunction": "Design"
+    },
+    {
+      "code": "D-SR",
+      "panel": "Security Requirements",
+      "officialName": "Security Requirements",
+      "businessFunction": "Design"
+    },
+    {
+      "code": "D-SA",
+      "panel": "Security Architecture",
+      "officialName": "Secure Architecture",
+      "businessFunction": "Design"
+    },
+    {
+      "code": "I-SB",
+      "panel": "Secure Build",
+      "officialName": "Secure Build",
+      "businessFunction": "Implementation"
+    },
+    {
+      "code": "I-SD",
+      "panel": "Secure Deployment",
+      "officialName": "Secure Deployment",
+      "businessFunction": "Implementation"
+    },
+    {
+      "code": "I-DM",
+      "panel": "Defect Management",
+      "officialName": "Defect Management",
+      "businessFunction": "Implementation"
+    },
+    {
+      "code": "V-AA",
+      "panel": "Architecture Assessment",
+      "officialName": "Architecture Assessment",
+      "businessFunction": "Verification"
+    },
+    {
+      "code": "V-RT",
+      "panel": "Requirements-driven Testing",
+      "officialName": "Requirements-driven Testing",
+      "businessFunction": "Verification"
+    },
+    {
+      "code": "V-ST",
+      "panel": "Security Testing",
+      "officialName": "Security Testing",
+      "businessFunction": "Verification"
+    },
+    {
+      "code": "O-IM",
+      "panel": "Incident Management",
+      "officialName": "Incident Management",
+      "businessFunction": "Operations"
+    },
+    {
+      "code": "O-EM",
+      "panel": "Environment Management",
+      "officialName": "Environment Management",
+      "businessFunction": "Operations"
+    },
+    {
+      "code": "O-OM",
+      "panel": "Operational Management",
+      "officialName": "Operational Management",
+      "businessFunction": "Operations"
+    }
+  ],
+  "questions": [
+    {
+      "position": 1,
+      "code": "G-SM-1-A",
+      "id": "64f49a28334e4a40a04e534225a941d2",
+      "panel": "Strategy and Metrics",
+      "text": "Do you understand the enterprise-wide risk appetite for your applications?",
+      "quality": [
+        "You capture the risk appetite of your organization's executive leadership",
+        "The organization's leadership vets and approves the set of risks",
+        "You identify the main business and technical threats to your assets and data",
+        "You document risks and store them in an accessible location"
+      ],
+      "answers": [
+        "No",
+        "Yes, it covers general risks",
+        "Yes, it covers organization-specific risks",
+        "Yes, it covers risks and opportunities"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 2,
+      "code": "G-SM-2-A",
+      "id": "8fd0374f0b63476eacb3cadca99b1538",
+      "panel": "Strategy and Metrics",
+      "text": "Do you have a strategic plan for application security and use it to make decisions?",
+      "quality": [
+        "The plan reflects the organization's business priorities and risk appetite",
+        "The plan includes measurable milestones and a budget",
+        "The plan is consistent with the organization's business drivers and risks",
+        "The plan lays out a roadmap for strategic and tactical initiatives",
+        "You have buy-in from stakeholders, including development teams"
+      ],
+      "answers": [
+        "No",
+        "Yes, we have a plan that can be used for decision making",
+        "Yes, we consult the plan before making significant decisions",
+        "Yes, we consult the plan often, and it is aligned with our application security strategy"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 3,
+      "code": "G-SM-3-A",
+      "id": "74eaee0cbf454a46adeb2619850bbcb3",
+      "panel": "Strategy and Metrics",
+      "text": "Do you regularly review and update the Strategic Plan for Application Security?",
+      "quality": [
+        "You review and update the plan in response to significant changes in the business environment, the organization, or its risk appetite",
+        "Plan update steps include reviewing the plan with all the stakeholders and updating the business drivers and strategies",
+        "You adjust the plan and roadmap based on lessons learned from completed roadmap activities",
+        "You publish progress information on roadmap activities, making sure they are available to all stakeholders"
+      ],
+      "answers": [
+        "No",
+        "Yes, but review is ad-hoc",
+        "Yes, we review it regularly",
+        "Yes, we review it continuously"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 4,
+      "code": "G-SM-1-B",
+      "id": "6aa85d5f3c03428aa064447fa50fa66b",
+      "panel": "Strategy and Metrics",
+      "text": "Do you use a set of metrics to measure the effectiveness and efficiency of the application security program across applications?",
+      "quality": [
+        "You document each metric, including a description of the sources, measurement coverage, and guidance on how to use it to explain application security trends",
+        "Metrics include measures of effort, results, and environment measurement categories",
+        "Most of the metrics are frequently measured, easy or inexpensive to gather, and expressed as a cardinal number or a percentage",
+        "Application security and development teams publish metrics"
+      ],
+      "answers": [
+        "No",
+        "Yes, for one metrics category",
+        "Yes, for two metrics categories",
+        "Yes, for all three metrics categories"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 5,
+      "code": "G-SM-2-B",
+      "id": "26f12b057f2b44f386d9af391383b590",
+      "panel": "Strategy and Metrics",
+      "text": "Have you defined Key Performance Indicators (KPIs) from available application security metrics?",
+      "quality": [
+        "You define KPIs after gathering enough information to establish realistic objectives",
+        "You develop KPIs with buy-in from the leadership and teams responsible for application security",
+        "KPIs are available to the application teams and include acceptability thresholds and guidance in case teams need to take action",
+        "Success of the application security program is clearly visible based on defined KPIs"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some of the metrics",
+        "Yes, for at least half of the metrics",
+        "Yes, for most or all of the metrics"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 6,
+      "code": "G-SM-3-B",
+      "id": "efdc34fbb75b405b8107d63d58fa7286",
+      "panel": "Strategy and Metrics",
+      "text": "Do you update the Application Security strategy and roadmap based on application security metrics and KPIs?",
+      "quality": [
+        "You review KPIs at least yearly for their efficiency and effectiveness",
+        "KPIs and application security metrics trigger most of the changes to the application security strategy"
+      ],
+      "answers": [
+        "No",
+        "Yes, but review is ad-hoc",
+        "Yes, we review it regularly",
+        "Yes, we review it continuously"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 7,
+      "code": "G-PC-1-A",
+      "id": "d15bfcd426d24a43b9417a0464b3af44",
+      "panel": "Policy and Compliance",
+      "text": "Do you have and apply a common set of policies and standards throughout your organization?",
+      "quality": [
+        "You have adapted existing standards appropriate for the organization’s industry to account for domain-specific considerations",
+        "Your standards are aligned with your policies and incorporate technology-specific implementation guidance"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some applications",
+        "Yes, for at least half of the applications",
+        "Yes, for most or all of the applications"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 8,
+      "code": "G-PC-2-A",
+      "id": "54aca12ea18e4073becbdd356cd3b3ef",
+      "panel": "Policy and Compliance",
+      "text": "Do you publish the organization's policies as test scripts or run-books for easy interpretation by development teams?",
+      "quality": [
+        "You create verification checklists and test scripts where applicable, aligned with the policy's requirements and the implementation guidance in the associated standards",
+        "You create versions adapted to each development methodology and technology the organization uses"
+      ],
+      "answers": [
+        "No",
+        "Yes, some content",
+        "Yes, at least half of the content",
+        "Yes, most or all of the content"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 9,
+      "code": "G-PC-3-A",
+      "id": "073b78f0ce314757a05b15d9c6f96703",
+      "panel": "Policy and Compliance",
+      "text": "Do you regularly report on policy and standard compliance, and use that information to guide compliance improvement efforts?",
+      "quality": [
+        "You have procedures (automated, if possible) to regularly generate compliance reports",
+        "You deliver compliance reports to all relevant stakeholders",
+        "Stakeholders use the reported compliance status information to identify areas for improvement"
+      ],
+      "answers": [
+        "No",
+        "Yes, but reporting is ad-hoc",
+        "Yes, we report at regular times",
+        "Yes, we report continuously"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 10,
+      "code": "G-PC-1-B",
+      "id": "4bb7dd93f5874730bd84b41cb56ce60a",
+      "panel": "Policy and Compliance",
+      "text": "Do you have a complete picture of your external compliance obligations?",
+      "quality": [
+        "You have identified all sources of external compliance obligations",
+        "You have captured and reconciled compliance obligations from all sources"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some applications",
+        "Yes, for at least half of the applications",
+        "Yes, for most or all of the applications"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 11,
+      "code": "G-PC-2-B",
+      "id": "84d5a7f8d9e647db95288329f64fc41d",
+      "panel": "Policy and Compliance",
+      "text": "Do you have a standard set of security requirements and verification procedures addressing the organization's external compliance obligations?",
+      "quality": [
+        "You map each external compliance obligation to a well-defined set of application requirements",
+        "You define verification procedures, including automated tests, to verify compliance with compliance-related requirements"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some obligations",
+        "Yes, for at least half of the obligations",
+        "Yes, for most or all of the obligations"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 12,
+      "code": "G-PC-3-B",
+      "id": "6a81ec4bcd1f43de95b91a7f50a40244",
+      "panel": "Policy and Compliance",
+      "text": "Do you regularly report on adherence to external compliance obligations and use that information to guide efforts to close compliance gaps?",
+      "quality": [
+        "You have established, well-defined compliance metrics",
+        "You measure and report on applications' compliance metrics regularly",
+        "Stakeholders use the reported compliance status information to identify compliance gaps and prioritize gap remediation efforts"
+      ],
+      "answers": [
+        "No",
+        "Yes, but reporting is ad-hoc",
+        "Yes, we report at regular times",
+        "Yes, we report continuously"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 13,
+      "code": "G-EG-1-A",
+      "id": "3d801ea0b0ad4c44ba2b0408ebcc750b",
+      "panel": "Education and Guidance",
+      "text": "Do you require employees involved with application development to take SDLC training?",
+      "quality": [
+        "Training is repeatable, consistent, and available to anyone involved with software development lifecycle",
+        "Training includes relevant content from the latest OWASP Top 10 and covers concepts such as Least Privilege, Defense-in-Depth, Fail Secure (Safe), Complete Mediation, Session Management, Open Design, and Psychological Acceptability",
+        "Training requires a sign-off or an acknowledgement from attendees",
+        "You have reviewed the training content within the last 12 months, and have completed any required updates",
+        "All new covered staff are required to complete training during their onboarding process",
+        "Existing covered staff are required to complete training when content is added/revised, or complete refresher training at least every 24 months, whichever comes first"
+      ],
+      "answers": [
+        "No",
+        "Yes, some of them",
+        "Yes, at least half of them",
+        "Yes, most or all of them"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 14,
+      "code": "G-EG-2-A",
+      "id": "1962ef9fe4cf488a8d10ccbcdc8bb926",
+      "panel": "Education and Guidance",
+      "text": "Is training customized for individual roles such as developers, testers, or security champions?",
+      "quality": [
+        "Training includes all topics from maturity level 1, and adds more specific tools, techniques, and demonstrations",
+        "Training is mandatory for all employees and contractors",
+        "Training includes input from in-house SMEs and trainees",
+        "Training includes demonstrations of tools and techniques developed in-house",
+        "You use feedback to enhance and make future training more relevant"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some of the training",
+        "Yes, for at least half of the training",
+        "Yes, for most or all of the training"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 15,
+      "code": "G-EG-3-A",
+      "id": "c7147e96d99849a994e63d5732c26220",
+      "panel": "Education and Guidance",
+      "text": "Have you implemented a Learning Management System or equivalent to track employee training and certification processes?",
+      "quality": [
+        "A Learning Management System (LMS) is used to track trainings and certifications",
+        "Training is based on internal standards, policies, and procedures",
+        "You use certification programs or attendance records to determine access to development systems and resources"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some of the training",
+        "Yes, for at least half of the training",
+        "Yes, for most or all of the training"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 16,
+      "code": "G-EG-1-B",
+      "id": "21a9b65765a844e0b27a074f2b4306a1",
+      "panel": "Education and Guidance",
+      "text": "Have you identified a Security Champion for each development team?",
+      "quality": [
+        "Security Champions receive appropriate training",
+        "Application Security and Development teams receive periodic briefings from Security Champions on the overall status of security initiatives and fixes",
+        "The Security Champion reviews the results of external testing before adding to the application backlog"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some teams",
+        "Yes, for at least half of the teams",
+        "Yes, for most or all of the teams"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 17,
+      "code": "G-EG-2-B",
+      "id": "fe0485b5026d4b2b9a7c99260addc912",
+      "panel": "Education and Guidance",
+      "text": "Does the organization have a Secure Software Center of Excellence (SSCE)?",
+      "quality": [
+        "The SSCE has a charter defining its role in the organization",
+        "Development teams review all significant architectural changes with the SSCE",
+        "The SSCE publishes SDLC standards and guidelines related to Application Security",
+        "Product Champions are responsible for promoting the use of specific security tools"
+      ],
+      "answers": [
+        "No",
+        "Yes, we started implementing it",
+        "Yes, for part of the organization",
+        "Yes, for the entire organization"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 18,
+      "code": "G-EG-3-B",
+      "id": "871a30e6aaef4905a3d3302ceea808f4",
+      "panel": "Education and Guidance",
+      "text": "Is there a centralized portal where developers and application security professionals from different teams and business units are able to communicate and share information?",
+      "quality": [
+        "The organization promotes use of a single portal across different teams and business units",
+        "The portal is used for timely information such as notification of security incidents, tool updates, architectural standard changes, and other related announcements",
+        "The portal is widely recognized by developers and architects as a centralized repository of the organization-specific application security information",
+        "All content is considered persistent and searchable",
+        "The portal provides access to application-specific security metrics"
+      ],
+      "answers": [
+        "No",
+        "Yes, we started implementing it",
+        "Yes, for part of the organization",
+        "Yes, for the entire organization"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 19,
+      "code": "D-TA-1-A",
+      "id": "71c02652a9ba4b10a0cc0179c7ce869f",
+      "panel": "Threat Assessment",
+      "text": "Do you classify applications according to business risk based on a simple and predefined set of questions?",
+      "quality": [
+        "An agreed-upon risk classification exists",
+        "The application team understands the risk classification",
+        "The risk classification covers critical aspects of business risks the organization is facing",
+        "The organization has an inventory for the applications in scope"
+      ],
+      "answers": [
+        "No",
+        "Yes, some of them",
+        "Yes, at least half of them",
+        "Yes, most or all of them"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 20,
+      "code": "D-TA-2-A",
+      "id": "897306b66f16454eab7b5a2355d31c11",
+      "panel": "Threat Assessment",
+      "text": "Do you use centralized and quantified application risk profiles to evaluate business risk?",
+      "quality": [
+        "The application risk profile is in line with the organizational risk standard",
+        "The application risk profile covers impact to security and privacy",
+        "You validate the quality of the risk profile manually and/or automatically",
+        "The application risk profiles are stored in a central inventory"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some applications",
+        "Yes, for at least half of the applications",
+        "Yes, for most or all of the applications"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 21,
+      "code": "D-TA-3-A",
+      "id": "7e541611f3c749f285ac27f0a9ba7d55",
+      "panel": "Threat Assessment",
+      "text": "Do you regularly review and update the risk profiles for your applications?",
+      "quality": [
+        "The organizational risk standard considers historical feedback to improve the evaluation method",
+        "Significant changes in the application or business context trigger a review of the relevant risk profiles"
+      ],
+      "answers": [
+        "No",
+        "Yes, but we do it ad-hoc",
+        "Yes, we do it regularly",
+        "Yes, we do it continuously"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 22,
+      "code": "D-TA-1-B",
+      "id": "e9dcf4f79e2e487fb74df5e15a14a91b",
+      "panel": "Threat Assessment",
+      "text": "Do you identify and manage architectural design flaws with threat modeling?",
+      "quality": [
+        "You perform threat modeling for high-risk applications",
+        "You use simple threat checklists, such as STRIDE",
+        "You persist the outcome of a threat model for later use"
+      ],
+      "answers": [
+        "No",
+        "Yes, some of them",
+        "Yes, at least half of them",
+        "Yes, most or all of them"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 23,
+      "code": "D-TA-2-B",
+      "id": "42cfabd13db34fd0b35e92af917eb1b8",
+      "panel": "Threat Assessment",
+      "text": "Do you use a standard methodology, aligned with your application risk levels?",
+      "quality": [
+        "You train your architects, security champions, and other stakeholders on how to do practical threat modeling",
+        "Your threat modeling methodology includes at least diagramming, threat identification, design flaw mitigations, and how to validate your threat model artifacts",
+        "Changes in the application or business context trigger a review of the relevant threat models",
+        "You capture the threat modeling artifacts with tools used by your application teams"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some applications",
+        "Yes, for at least half of the applications",
+        "Yes, for most or all of the applications"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 24,
+      "code": "D-TA-3-B",
+      "id": "cd639e5458ca4f60be60bc9d47314648",
+      "panel": "Threat Assessment",
+      "text": "Do you regularly review and update the threat modeling methodology for your applications?",
+      "quality": [
+        "The threat modeling methodology considers historical feedback for improvement",
+        "You regularly (e.g., yearly) review the existing threat models to verify that no new threats are relevant for your applications",
+        "You automate parts of your threat modeling process with threat modeling tools"
+      ],
+      "answers": [
+        "No",
+        "Yes, but review is ad-hoc",
+        "Yes, we review it regularly",
+        "Yes, we review it continuously"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 25,
+      "code": "D-SR-1-A",
+      "id": "645207bf33584cc6a535e42bae7667c9",
+      "panel": "Security Requirements",
+      "text": "Do project teams specify security requirements during development?",
+      "quality": [
+        "Teams derive security requirements from functional requirements and customer or organization concerns",
+        "Security requirements are specific, measurable, and reasonable",
+        "Security requirements are in line with the organizational baseline"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some applications",
+        "Yes, for at least half of the applications",
+        "Yes, for most or all of the applications"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 26,
+      "code": "D-SR-2-A",
+      "id": "2d458a65858c48af94f25f9858bd8ed7",
+      "panel": "Security Requirements",
+      "text": "Do you define, structure, and include prioritization in the artifacts of the security requirements gathering process?",
+      "quality": [
+        "Security requirements take into consideration domain-specific knowledge when applying policies and guidance to product development",
+        "Domain experts are involved in the requirements definition process",
+        "You have an agreed-upon structured notation for security requirements",
+        "Development teams have a security champion dedicated to reviewing security requirements and outcomes"
+      ],
+      "answers": [
+        "No",
+        "Yes, some of the time",
+        "Yes, at least half of the time",
+        "Yes, most or all of the time"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 27,
+      "code": "D-SR-3-A",
+      "id": "dad421c501994b0fa2b2ab94ffe61176",
+      "panel": "Security Requirements",
+      "text": "Do you use a standard requirements framework to streamline the elicitation of security requirements?",
+      "quality": [
+        "A security requirements framework is available for project teams",
+        "The framework is categorized by common requirements and standards-based requirements",
+        "The framework gives clear guidance on the quality of requirements and how to describe them",
+        "The framework is adaptable to specific business requirements"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some applications",
+        "Yes, for at least half of the applications",
+        "Yes, for most or all of the applications"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 28,
+      "code": "D-SR-1-B",
+      "id": "795e7ddd03f2443c851e34fc6e023d71",
+      "panel": "Security Requirements",
+      "text": "Do stakeholders review vendor collaborations for security requirements and methodology?",
+      "quality": [
+        "You consider including specific security requirements, activities, and processes when creating third-party agreements",
+        "A vendor questionnaire is available and used to assess the strengths and weaknesses of your suppliers"
+      ],
+      "answers": [
+        "No",
+        "Yes, some of the time",
+        "Yes, at least half of the time",
+        "Yes, most or all of the time"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 29,
+      "code": "D-SR-2-B",
+      "id": "dffdd9659e6243d7bcbcbc0dff4429fc",
+      "panel": "Security Requirements",
+      "text": "Do vendors meet the security responsibilities and quality measures of service level agreements defined by the organization?",
+      "quality": [
+        "You discuss security requirements with the vendor when creating vendor agreements",
+        "Vendor agreements provide specific guidance on security defect remediation within an agreed-upon timeframe",
+        "The organization has a templated agreement of responsibilities and service levels for key vendor security processes",
+        "You measure key performance indicators"
+      ],
+      "answers": [
+        "No",
+        "Yes, some of the time",
+        "Yes, at least half of the time",
+        "Yes, most or all of the time"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 30,
+      "code": "D-SR-3-B",
+      "id": "497753e656514aa6bdf3030bebcb3fbe",
+      "panel": "Security Requirements",
+      "text": "Are vendors aligned with standard security controls and software development tools and processes that the organization utilizes?",
+      "quality": [
+        "The vendor has a secure SDLC that includes secure build, secure deployment, defect management, and incident management, meets the security expectations of your organization, and is able to demonstrate operating effectiveness of practices.",
+        "You verify the solution meets quality and security objectives before every major release",
+        "When standard verification processes are not available, you use compensating controls such as software composition analysis and independent penetration testing"
+      ],
+      "answers": [
+        "No",
+        "Yes, some of the time",
+        "Yes, at least half of the time",
+        "Yes, most or all of the time"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 31,
+      "code": "D-SA-1-A",
+      "id": "c4eb5618d1814173a995f8aea96f1c0b",
+      "panel": "Security Architecture",
+      "text": "Do teams use security principles during design?",
+      "quality": [
+        "You have an agreed upon checklist of security principles",
+        "You store your checklist in an accessible location",
+        "Relevant stakeholders understand security principles"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some applications",
+        "Yes, for at least half of the applications",
+        "Yes, for most or all of the applications"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 32,
+      "code": "D-SA-2-A",
+      "id": "3f1a3a84c85f4e339bcc5c9ecca5c73a",
+      "panel": "Security Architecture",
+      "text": "Do you use shared security services during design?",
+      "quality": [
+        "You have a documented list of reusable security services, available to relevant stakeholders",
+        "You have reviewed the baseline security posture for each selected service",
+        "Your designers are trained to integrate each selected service following available guidance"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some applications",
+        "Yes, for at least half of the applications",
+        "Yes, for most or all of the applications"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 33,
+      "code": "D-SA-3-A",
+      "id": "cb88049632b54a15b3d610c4d492e83e",
+      "panel": "Security Architecture",
+      "text": "Do you base your design on available reference architectures?",
+      "quality": [
+        "You have one or more approved reference architectures documented and available to stakeholders",
+        "You improve the reference architectures continuously based on insights and best practices",
+        "You provide a set of components, libraries, and tools to implement each reference architecture"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some applications",
+        "Yes, for at least half of the applications",
+        "Yes, for most or all of the applications"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 34,
+      "code": "D-SA-1-B",
+      "id": "47c8fb0cae5944d090d7f73f7632dc9f",
+      "panel": "Security Architecture",
+      "text": "Do you evaluate the security quality of important technologies used for development?",
+      "quality": [
+        "You have a list of the most important technologies used in, or in support of, each application",
+        "You identify and track technological risks",
+        "You ensure the risks to these technologies are in line with the organizational baseline"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some applications",
+        "Yes, for at least half of the applications",
+        "Yes, for most or all of the applications"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 35,
+      "code": "D-SA-2-B",
+      "id": "b63b5fa0f5bc455bb5b1dd9168c44000",
+      "panel": "Security Architecture",
+      "text": "Do you have a list of recommended technologies for the organization?",
+      "quality": [
+        "The list is based on technologies used in the software portfolio",
+        "Lead architects and developers review and approve the list",
+        "You share the list across the organization",
+        "You review and update the list at least yearly"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some of the technology domains",
+        "Yes, for at least half of the technology domains",
+        "Yes, for most or all of the technology domains"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 36,
+      "code": "D-SA-3-B",
+      "id": "f4722a4fdfc44a45be5b5ee8dd7b735f",
+      "panel": "Security Architecture",
+      "text": "Do you enforce the use of recommended technologies within the organization?",
+      "quality": [
+        "You monitor applications regularly for the correct use of the recommended technologies",
+        "You solve violations against the list according to organizational policies",
+        "You take action if the number of violations falls outside the yearly objectives"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some applications",
+        "Yes, for at least half of the applications",
+        "Yes, for most or all of the applications"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 37,
+      "code": "I-SB-1-A",
+      "id": "70d6044a223b402c8e2b6f9d1e936641",
+      "panel": "Secure Build",
+      "text": "Is your full build process formally described?",
+      "quality": [
+        "You have enough information to recreate the build processes",
+        "Your build documentation is up to date",
+        "Your build documentation is stored in an accessible location",
+        "Produced artifact checksums are created during build to support later verification",
+        "You harden the tools that are used within the build process"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some applications",
+        "Yes, for at least half of the applications",
+        "Yes, for most or all of the applications"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 38,
+      "code": "I-SB-2-A",
+      "id": "b5d33583538b4878bb4674a5f838b8ea",
+      "panel": "Secure Build",
+      "text": "Is the build process fully automated?",
+      "quality": [
+        "The build process itself doesn't require any human interaction",
+        "Your build tools are hardened as per best practice and vendor guidance",
+        "You encrypt the secrets required by the build tools and control access based on the principle of least privilege"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some applications",
+        "Yes, for at least half of the applications",
+        "Yes, for most or all of the applications"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 39,
+      "code": "I-SB-3-A",
+      "id": "ee775955bf7f48d294c75f6384232f48",
+      "panel": "Secure Build",
+      "text": "Do you enforce automated security checks in your build processes?",
+      "quality": [
+        "Builds fail if the application doesn't meet a predefined security baseline",
+        "You have a maximum accepted severity for vulnerabilities",
+        "You log warnings and failures in a centralized system",
+        "You select and configure tools to evaluate each application against its security requirements at least once a year"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some applications",
+        "Yes, for at least half of the applications",
+        "Yes, for most or all of the applications"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 40,
+      "code": "I-SB-1-B",
+      "id": "1e28b82cc3ba4e4ea2552746e17c25af",
+      "panel": "Secure Build",
+      "text": "Do you have solid knowledge of the dependencies you rely on?",
+      "quality": [
+        "You have a current bill of materials (BOM) for every application",
+        "You can quickly find out which applications are affected by a particular CVE",
+        "You have analyzed, addressed, and documented findings from dependencies at least once in the last three months"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some applications",
+        "Yes, for at least half of the applications",
+        "Yes, for most or all of the applications"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 41,
+      "code": "I-SB-2-B",
+      "id": "ef798e60155d453186364c94a8f8935d",
+      "panel": "Secure Build",
+      "text": "Do you handle third-party dependency risk through a formal process?",
+      "quality": [
+        "You keep a list of approved dependencies that meet predefined criteria",
+        "You automatically evaluate dependencies for new CVEs and alert responsible staff",
+        "You automatically detect and alert to license changes with possible impact on legal application usage",
+        "You track and alert to usage of unmaintained dependencies",
+        "You reliably detect and remove unnecessary dependencies from the software"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some applications",
+        "Yes, for at least half of the applications",
+        "Yes, for most or all of the applications"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 42,
+      "code": "I-SB-3-B",
+      "id": "418e98e2939546e69a24d0c3c4c8d217",
+      "panel": "Secure Build",
+      "text": "Do you prevent the build of software if it is affected by vulnerabilities in dependencies?",
+      "quality": [
+        "Your build system is connected to a system for tracking 3rd party dependency risk, causing build to fail unless the vulnerability is evaluated to be a false positive or the risk is explicitly accepted",
+        "You scan your dependencies using a static analysis tool",
+        "You report findings back to dependency authors using an established responsible disclosure process",
+        "Using a new dependency not evaluated for security risks causes the build to fail"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some applications",
+        "Yes, for at least half of the applications",
+        "Yes, for most or all of the applications"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 43,
+      "code": "I-SD-1-A",
+      "id": "24697d43707b4d83a6a5819a9db9a75d",
+      "panel": "Secure Deployment",
+      "text": "Do you use repeatable deployment processes?",
+      "quality": [
+        "You have enough information to run the deployment processes",
+        "Your deployment documentation is up to date",
+        "Your deployment documentation is accessible to relevant stakeholders",
+        "You ensure that only defined qualified personnel can trigger a deployment",
+        "You harden the tools that are used within the deployment process"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some applications",
+        "Yes, for at least half of the applications",
+        "Yes, for most or all of the applications"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 44,
+      "code": "I-SD-2-A",
+      "id": "7ef6753cda0d4da6ad194e56650f584d",
+      "panel": "Secure Deployment",
+      "text": "Are deployment processes automated and employing security checks?",
+      "quality": [
+        "Deployment processes are automated on all stages",
+        "Deployment includes automated security testing procedures",
+        "You alert responsible staff to identified vulnerabilities",
+        "You have logs available for your past deployments for a defined period of time"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some applications",
+        "Yes, for at least half of the applications",
+        "Yes, for most or all of the applications"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 45,
+      "code": "I-SD-3-A",
+      "id": "f87fddbf283a4c38b45a3125d827dd27",
+      "panel": "Secure Deployment",
+      "text": "Do you consistently validate the integrity of deployed artifacts?",
+      "quality": [
+        "You prevent or roll back deployment if you detect an integrity breach",
+        "The verification is done against signatures created during the build time",
+        "If checking of signatures is not possible (e.g. externally built software), you introduce compensating measures"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some applications",
+        "Yes, for at least half of the applications",
+        "Yes, for most or all of the applications"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 46,
+      "code": "I-SD-1-B",
+      "id": "37c6a5618a6344b386eb872619cfe53f",
+      "panel": "Secure Deployment",
+      "text": "Do you limit access to application secrets according to the least privilege principle?",
+      "quality": [
+        "You store production secrets protected in a secured location",
+        "Developers do not have access to production secrets",
+        "Production secrets are not available in non-production environments"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some applications",
+        "Yes, for at least half of the applications",
+        "Yes, for most or all of the applications"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 47,
+      "code": "I-SD-2-B",
+      "id": "c5f66e97db174d8c9dc2d82fbad9d4e3",
+      "panel": "Secure Deployment",
+      "text": "Do you inject production secrets into configuration files during deployment?",
+      "quality": [
+        "Source code files no longer contain active application secrets",
+        "Under normal circumstances, no humans access secrets during deployment procedures",
+        "You log and alert when abnormal secrets access is attempted"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some applications",
+        "Yes, for at least half of the applications",
+        "Yes, for most or all of the applications"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 48,
+      "code": "I-SD-3-B",
+      "id": "50af7a14ddf2408fb4576e3972cf13e3",
+      "panel": "Secure Deployment",
+      "text": "Do you practice proper lifecycle management for application secrets?",
+      "quality": [
+        "You generate and synchronize secrets using a vetted solution",
+        "Secrets are different between different application instances",
+        "Secrets are regularly updated"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some applications",
+        "Yes, for at least half of the applications",
+        "Yes, for most or all of the applications"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 49,
+      "code": "I-DM-1-A",
+      "id": "7f92b3f940cb4229a6079016269d76c6",
+      "panel": "Defect Management",
+      "text": "Do you track all known security defects in accessible locations?",
+      "quality": [
+        "You can easily get an overview of all security defects impacting one application",
+        "You have at least a rudimentary classification scheme in place",
+        "The process includes a strategy for handling false positives and duplicate entries",
+        "The defect management system covers defects from various sources and activities"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some applications",
+        "Yes, for at least half of the applications",
+        "Yes, for most or all of the applications"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 50,
+      "code": "I-DM-2-A",
+      "id": "5b333ff2dd474381b0af595ff13dcdcf",
+      "panel": "Defect Management",
+      "text": "Do you keep an overview of the state of security defects across the organization?",
+      "quality": [
+        "A single severity scheme is applied to all defects across the organization",
+        "The scheme includes SLAs for fixing particular severity classes",
+        "You regularly report compliance to SLAs"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some applications",
+        "Yes, for at least half of the applications",
+        "Yes, for most or all of the applications"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 51,
+      "code": "I-DM-3-A",
+      "id": "6b5eac7b9e2f49e2a2cda600ef70ad99",
+      "panel": "Defect Management",
+      "text": "Do you enforce SLAs for fixing security defects?",
+      "quality": [
+        "You automatically generate alerts for SLA breaches and transfer respective defects to the risk management process",
+        "You integrate relevant tooling (e.g. monitoring, build, deployment) with the defect management system"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some applications",
+        "Yes, for at least half of the applications",
+        "Yes, for most or all of the applications"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 52,
+      "code": "I-DM-1-B",
+      "id": "29df0959af8f403383c8ad01a0f3c478",
+      "panel": "Defect Management",
+      "text": "Do you use basic metrics about recorded security defects to carry out quick-win improvement activities?",
+      "quality": [
+        "You have analyzed your recorded metrics at least once in the last year",
+        "At least basic information about this initiative is recorded and available",
+        "You have identified and carried out at least one quick-win activity based on the data"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some applications",
+        "Yes, for at least half of the applications",
+        "Yes, for most or all of the applications"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 53,
+      "code": "I-DM-2-B",
+      "id": "1a849e8fd3ae41a4b3675947482426da",
+      "panel": "Defect Management",
+      "text": "Do you improve your security assurance program upon standardized metrics?",
+      "quality": [
+        "You document metrics for defect classification and categorization and keep them up to date",
+        "Executive management regularly receives information about defects and has acted upon it in the last year",
+        "You regularly share technical details about security defects among teams"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some applications",
+        "Yes, for at least half of the applications",
+        "Yes, for most or all of the applications"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 54,
+      "code": "I-DM-3-B",
+      "id": "0247b5b573b843609fdff791a1cc7c1b",
+      "panel": "Defect Management",
+      "text": "Do you regularly evaluate the effectiveness of your security metrics so that their input helps drive your security strategy?",
+      "quality": [
+        "You have analyzed the effectiveness of the security metrics at least once in the last year",
+        "Where possible, you verify the correctness of the data automatically",
+        "The metrics are aggregated with other sources like threat intelligence or incident management",
+        "You derived at least one strategic activity from the metrics in the last year"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some applications",
+        "Yes, for at least half of the applications",
+        "Yes, for most or all of the applications"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 55,
+      "code": "V-AA-1-A",
+      "id": "2da7acf355814b75ab971fec36048f11",
+      "panel": "Architecture Assessment",
+      "text": "Do you review the application architecture for key security objectives on an ad-hoc basis?",
+      "quality": [
+        "You have an agreed upon model of the overall software architecture",
+        "You include components, interfaces, and integrations in the architecture model",
+        "You verify the correct provision of general security mechanisms",
+        "You log missing security controls as defects"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some applications",
+        "Yes, for at least half of the applications",
+        "Yes, for most or all of the applications"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 56,
+      "code": "V-AA-2-A",
+      "id": "b133d28653bc47a8a8574d1c60ec34f0",
+      "panel": "Architecture Assessment",
+      "text": "Do you regularly review the security mechanisms of your architecture?",
+      "quality": [
+        "You review compliance with internal and external requirements",
+        "You systematically review each interface in the system",
+        "You use a formalized review method and structured validation",
+        "You log missing security mechanisms as defects"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some applications",
+        "Yes, for at least half of the applications",
+        "Yes, for most or all of the applications"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 57,
+      "code": "V-AA-3-A",
+      "id": "ba213b2d5fc844a386010ca53cf87fb8",
+      "panel": "Architecture Assessment",
+      "text": "Do you regularly review the effectiveness of the security controls?",
+      "quality": [
+        "You evaluate the preventive, detective, and response capabilities of security controls",
+        "You evaluate the strategy alignment, appropriate support, and scalability of security controls",
+        "You evaluate the effectiveness at least yearly",
+        "You log identified shortcomings as defects"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some applications",
+        "Yes, for at least half of the applications",
+        "Yes, for most or all of the applications"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 58,
+      "code": "V-AA-1-B",
+      "id": "b920062a62d84883af0c167955ec10de",
+      "panel": "Architecture Assessment",
+      "text": "Do you review the application architecture for mitigations of typical threats on an ad-hoc basis?",
+      "quality": [
+        "You have an agreed upon model of the overall software architecture",
+        "Security savvy staff conduct the review",
+        "You consider different types of threats, including insider and data-related ones"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some applications",
+        "Yes, for at least half of the applications",
+        "Yes, for most or all of the applications"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 59,
+      "code": "V-AA-2-B",
+      "id": "2784c6272d174dcf932b188a69a8917d",
+      "panel": "Architecture Assessment",
+      "text": "Do you regularly evaluate the threats to your architecture?",
+      "quality": [
+        "You systematically review each threat identified in the Threat Assessment",
+        "Trained or experienced people lead the review exercise",
+        "You identify mitigating design-level features for each identified threat",
+        "You log unhandled threats as defects"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some applications",
+        "Yes, for at least half of the applications",
+        "Yes, for most or all of the applications"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 60,
+      "code": "V-AA-3-B",
+      "id": "df317b6ac5de4815a1ba7ac558d0263e",
+      "panel": "Architecture Assessment",
+      "text": "Do you regularly update your reference architectures based on architecture assessment findings?",
+      "quality": [
+        "You assess your architectures in a standardized, documented manner",
+        "You use recurring findings to trigger a review of reference architectures",
+        "You independently review the quality of the architecture assessments on an ad-hoc basis",
+        "You use reference architecture updates to trigger reviews of relevant shared solutions, in a risk-based manner"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some applications",
+        "Yes, for at least half of the applications",
+        "Yes, for most or all of the applications"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 61,
+      "code": "V-RT-1-A",
+      "id": "cb085e0a25724700bc10c73cfcc8f6a5",
+      "panel": "Requirements-driven Testing",
+      "text": "Do you test applications for the correct functioning of standard security controls?",
+      "quality": [
+        "Security testing at least verifies the implementation of authentication, access control, input validation, encoding and escaping data, and encryption controls",
+        "Security testing executes whenever the application changes its use of the controls"
+      ],
+      "answers": [
+        "No",
+        "Yes, some of them",
+        "Yes, at least half of them",
+        "Yes, most or all of them"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 62,
+      "code": "V-RT-2-A",
+      "id": "d6b26a63243d4142bd2a8317e2875a03",
+      "panel": "Requirements-driven Testing",
+      "text": "Do you consistently write and execute test scripts to verify the functionality of security requirements?",
+      "quality": [
+        "You tailor tests to each application and assert expected security functionality",
+        "You capture test results as a pass or fail condition",
+        "Tests use a standardized framework or DSL"
+      ],
+      "answers": [
+        "No",
+        "Yes, some of them",
+        "Yes, at least half of them",
+        "Yes, most or all of them"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 63,
+      "code": "V-RT-3-A",
+      "id": "35413be30d9f415dbde45edbe3b17f31",
+      "panel": "Requirements-driven Testing",
+      "text": "Do you automatically test applications for security regressions?",
+      "quality": [
+        "You consistently write tests for all identified bugs (possibly exceeding a pre-defined severity threshold)",
+        "You collect security tests in a test suite that is part of the existing unit testing framework"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some applications",
+        "Yes, for at least half of the applications",
+        "Yes, for most or all of the applications"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 64,
+      "code": "V-RT-1-B",
+      "id": "749893a53df24c32bc887b6d5f7b3f7b",
+      "panel": "Requirements-driven Testing",
+      "text": "Do you test applications using randomization or fuzzing techniques?",
+      "quality": [
+        "Testing covers most or all of the application's main input parameters",
+        "You record and inspect all application crashes for security impact on a best-effort basis"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some applications",
+        "Yes, for at least half of the applications",
+        "Yes, for most or all of the applications"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 65,
+      "code": "V-RT-2-B",
+      "id": "b2afb33fe6ef4b6e90e029059f7a7124",
+      "panel": "Requirements-driven Testing",
+      "text": "Do you create abuse cases from functional requirements and use them to drive security tests?",
+      "quality": [
+        "Important business functionality has corresponding abuse cases",
+        "You build abuse stories around relevant personas with well-defined motivations and characteristics",
+        "You capture identified weaknesses as security requirements"
+      ],
+      "answers": [
+        "No",
+        "Yes, some of the time",
+        "Yes, at least half of the time",
+        "Yes, most or all of the time"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 66,
+      "code": "V-RT-3-B",
+      "id": "814caca2fc5241dcb90c48302ac031b2",
+      "panel": "Requirements-driven Testing",
+      "text": "Do you perform denial of service and security stress testing?",
+      "quality": [
+        "Stress tests target specific application resources (e.g. memory exhaustion by saving large amounts of data to a user session)",
+        "You design tests around relevant personas with well-defined capabilities (knowledge, resources)",
+        "You feed the results back to the Design practices"
+      ],
+      "answers": [
+        "No",
+        "Yes, some of the time",
+        "Yes, at least half of the time",
+        "Yes, most or all of the time"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 67,
+      "code": "V-ST-1-A",
+      "id": "bef645da8ccd477bbd10685dd52ad40e",
+      "panel": "Security Testing",
+      "text": "Do you scan applications with automated security testing tools?",
+      "quality": [
+        "You dynamically generate inputs for security tests using automated tools",
+        "You choose the security testing tools to fit the organization's architecture and technology stack, and balance depth and accuracy of inspection with usability of findings to the organization"
+      ],
+      "answers": [
+        "No",
+        "Yes, some of them",
+        "Yes, at least half of them",
+        "Yes, most or all of them"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 68,
+      "code": "V-ST-2-A",
+      "id": "c013b6f9d973425cb63f21f4f8b84c30",
+      "panel": "Security Testing",
+      "text": "Do you customize the automated security tools to your applications and technology stacks?",
+      "quality": [
+        "You tune and select tool features which match your application or technology stack",
+        "You minimize false positives by silencing or automatically filtering irrelevant warnings or low-probability findings",
+        "You minimize false negatives by leveraging tool extensions or DSLs to customize tools for your application or organizational standards"
+      ],
+      "answers": [
+        "No",
+        "Yes, some of them",
+        "Yes, at least half of them",
+        "Yes, most or all of them"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 69,
+      "code": "V-ST-3-A",
+      "id": "009a8fafe5dd41889947a6b2c6769bbe",
+      "panel": "Security Testing",
+      "text": "Do you integrate automated security testing into the build and deploy process?",
+      "quality": [
+        "Management and business stakeholders track and review test results throughout the development cycle",
+        "You merge test results into a central dashboard and feed them into defect management"
+      ],
+      "answers": [
+        "No",
+        "Yes, some of it",
+        "Yes, at least half of it",
+        "Yes, most or all of it"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 70,
+      "code": "V-ST-1-B",
+      "id": "77dd81adf35f43608408e548c4972136",
+      "panel": "Security Testing",
+      "text": "Do you manually review the security quality of selected high-risk components?",
+      "quality": [
+        "Criteria exist to help the reviewer focus on high-risk components",
+        "Qualified personnel conduct reviews following documented guidelines",
+        "You address findings in accordance with the organization's defect management policy"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some components",
+        "Yes, for at least half of the components",
+        "Yes, for most or all of the components"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 71,
+      "code": "V-ST-2-B",
+      "id": "9a2af155ba424edfb321aa7592a09ed5",
+      "panel": "Security Testing",
+      "text": "Do you perform penetration testing for your applications at regular intervals?",
+      "quality": [
+        "Penetration testing uses application-specific security test cases to evaluate security",
+        "Penetration testing looks for both technical and logical issues in the application",
+        "Stakeholders review the test results and handle them in accordance with the organization's risk management",
+        "Qualified personnel perform penetration testing"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some applications",
+        "Yes, for at least half of the applications",
+        "Yes, for most or all of the applications"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 72,
+      "code": "V-ST-3-B",
+      "id": "b73bf8f0462340659e252e6471c6e831",
+      "panel": "Security Testing",
+      "text": "Do you use the results of security testing to improve the development lifecycle?",
+      "quality": [
+        "You use results from other security activities to improve integrated security testing during development",
+        "You review test results and incorporate them into security awareness training and security testing playbooks",
+        "Stakeholders review the test results and handle them in accordance with the organization's risk management"
+      ],
+      "answers": [
+        "No",
+        "Yes, but we improve it ad-hoc",
+        "Yes, we improve it regularly",
+        "Yes, we improve it continuously"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 73,
+      "code": "O-IM-1-A",
+      "id": "1aa1ec270db6496d8229e094fdbbc6e5",
+      "panel": "Incident Management",
+      "text": "Do you analyze log data for security incidents periodically?",
+      "quality": [
+        "You have a contact point for the creation of security incidents",
+        "You analyze data in accordance with the log data retention periods",
+        "The frequency of this analysis is aligned with the criticality of your applications"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some applications",
+        "Yes, for at least half of the applications",
+        "Yes, for most or all of the applications"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 74,
+      "code": "O-IM-2-A",
+      "id": "13b9816c06444ba99584e657bfa5833d",
+      "panel": "Incident Management",
+      "text": "Do you follow a documented process for incident detection?",
+      "quality": [
+        "The process has a dedicated owner",
+        "You store process documentation in an accessible location",
+        "The process considers an escalation path for further analysis",
+        "You train employees responsible for incident detection in this process",
+        "You have a checklist of potential attacks to simplify incident detection"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some applications",
+        "Yes, for at least half of the applications",
+        "Yes, for most or all of the applications"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 75,
+      "code": "O-IM-3-A",
+      "id": "09744a244f8d4076bec35130da92ea2b",
+      "panel": "Incident Management",
+      "text": "Do you review and update the incident detection process regularly?",
+      "quality": [
+        "You perform reviews at least annually",
+        "You update the checklist of potential attacks with external and internal data"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some applications",
+        "Yes, for at least half of the applications",
+        "Yes, for most or all of the applications"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 76,
+      "code": "O-IM-1-B",
+      "id": "0d889a913d484eb39b80f096f3a66019",
+      "panel": "Incident Management",
+      "text": "Do you respond to detected incidents?",
+      "quality": [
+        "You have a defined person or role for incident handling",
+        "You document security incidents"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some incidents",
+        "Yes, for at least half of the incidents",
+        "Yes, for most or all of the incidents"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 77,
+      "code": "O-IM-2-B",
+      "id": "dbb83b0d5b504db6a170710df4df347f",
+      "panel": "Incident Management",
+      "text": "Do you use a repeatable process for incident handling?",
+      "quality": [
+        "You have an agreed upon incident classification",
+        "The process considers Root Cause Analysis for high severity incidents",
+        "Employees responsible for incident response are trained in this process",
+        "Forensic analysis tooling is available"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some incident types",
+        "Yes, for at least half of the incident types",
+        "Yes, for most or all of the incident types"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 78,
+      "code": "O-IM-3-B",
+      "id": "91bd2bdc1c734d8dbffc30e37158ab00",
+      "panel": "Incident Management",
+      "text": "Do you have a dedicated incident response team available?",
+      "quality": [
+        "The team performs Root Cause Analysis for all security incidents unless there is a specific reason not to do so",
+        "You review and update the response process at least annually"
+      ],
+      "answers": [
+        "No",
+        "Yes, some of the time",
+        "Yes, at least half of the time",
+        "Yes, most or all of the time"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 79,
+      "code": "O-EM-1-A",
+      "id": "1e005e11997f4929a12fdb939599e77e",
+      "panel": "Environment Management",
+      "text": "Do you harden configurations for key components of your technology stacks?",
+      "quality": [
+        "You have identified the key components in each technology stack used",
+        "You have an established configuration standard for each key component"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some components",
+        "Yes, for at least half of the components",
+        "Yes, for most or all of the components"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 80,
+      "code": "O-EM-2-A",
+      "id": "41d33402a94c49538554ce77e9de6a72",
+      "panel": "Environment Management",
+      "text": "Do you have hardening baselines for your components?",
+      "quality": [
+        "You have assigned an owner for each baseline",
+        "The owner keeps their assigned baselines up to date",
+        "You store baselines in an accessible location",
+        "You train employees responsible for configurations in these baselines"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some components",
+        "Yes, for at least half of the components",
+        "Yes, for most or all of the components"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 81,
+      "code": "O-EM-3-A",
+      "id": "f4ec030280ee417099eaf12752a542ae",
+      "panel": "Environment Management",
+      "text": "Do you monitor and enforce conformity with hardening baselines?",
+      "quality": [
+        "You perform conformity checks regularly, preferably using automation",
+        "You store conformity check results in an accessible location",
+        "You follow an established process to address reported non-conformities",
+        "You review each baseline at least annually, and update it when required"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some components",
+        "Yes, for at least half of the components",
+        "Yes, for most or all of the components"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 82,
+      "code": "O-EM-1-B",
+      "id": "180e194b165d421c9d2c89258195a792",
+      "panel": "Environment Management",
+      "text": "Do you identify and patch vulnerable components?",
+      "quality": [
+        "You have an up-to-date list of components, including version information",
+        "You regularly review public sources for vulnerabilities related to your components"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some components",
+        "Yes, for at least half of the components",
+        "Yes, for most or all of the components"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 83,
+      "code": "O-EM-2-B",
+      "id": "0844b1a3be8b49ec83c7377a9f797cfc",
+      "panel": "Environment Management",
+      "text": "Do you follow an established process for updating components of your technology stacks?",
+      "quality": [
+        "The process includes vendor information for third-party patches",
+        "The process considers external sources to gather information about zero day attacks, and includes appropriate risk mitigation steps",
+        "The process includes guidance for prioritizing component updates"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some components",
+        "Yes, for at least half of the components",
+        "Yes, for most or all of the components"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 84,
+      "code": "O-EM-3-B",
+      "id": "6e72179a31c04024bb649346bfb03eb5",
+      "panel": "Environment Management",
+      "text": "Do you regularly evaluate components and review patch level status?",
+      "quality": [
+        "You update the list with components and versions",
+        "You identify and apply missing updates according to the existing SLA",
+        "You review and update the process based on feedback from the people who perform patching"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some components",
+        "Yes, for at least half of the components",
+        "Yes, for most or all of the components"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 85,
+      "code": "O-OM-1-A",
+      "id": "41b0c2ab37774000b2b81077605bbd93",
+      "panel": "Operational Management",
+      "text": "Do you protect and handle information according to protection requirements for data stored and processed on each application?",
+      "quality": [
+        "You know the data elements processed and stored by each application",
+        "You know the type and sensitivity level of each identified data element",
+        "You have controls to prevent propagation of unsanitized sensitive data from production to lower environments"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some applications",
+        "Yes, for at least half of the applications",
+        "Yes, for most or all of the applications"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 86,
+      "code": "O-OM-2-A",
+      "id": "424c004afec041058e89c396c9e88930",
+      "panel": "Operational Management",
+      "text": "Do you maintain a data catalog, including types, sensitivity levels, and processing and storage locations?",
+      "quality": [
+        "The data catalog is stored in an accessible location",
+        "You know which data elements are subject to specific regulation",
+        "You have controls for protecting and preserving data throughout its lifetime",
+        "You have retention requirements for data, and you destroy backups in a timely manner after the relevant retention period ends"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some of our data",
+        "Yes, for at least half of our data",
+        "Yes, for most or all of our data"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 87,
+      "code": "O-OM-3-A",
+      "id": "8176c4588bdd4e979e3c82566450696a",
+      "panel": "Operational Management",
+      "text": "Do you regularly review and update the data catalog and your data protection policies and procedures?",
+      "quality": [
+        "You have automated monitoring to detect attempted or actual violations of the Data Protection Policy",
+        "You have tools for data loss prevention, access control and tracking, or anomalous behavior detection",
+        "You periodically audit the operation of automated mechanisms, including backups and record deletions"
+      ],
+      "answers": [
+        "No",
+        "Yes, but we do it ad-hoc",
+        "Yes, we do it regularly",
+        "Yes, we do it continuously"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 88,
+      "code": "O-OM-1-B",
+      "id": "b50d81aba3734cb59d618fd74bc5c99e",
+      "panel": "Operational Management",
+      "text": "Do you identify and remove systems, applications, application dependencies, or services that are no longer used, have reached end of life, or are no longer actively developed or supported?",
+      "quality": [
+        "You do not use unsupported applications or dependencies",
+        "You manage customer/user migration from older versions for each product and customer/user group"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some applications",
+        "Yes, for at least half of the applications",
+        "Yes, for most or all of the applications"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 89,
+      "code": "O-OM-2-B",
+      "id": "f9c5a8649ddf4168b6f62d0018a32704",
+      "panel": "Operational Management",
+      "text": "Do you follow an established process for removing all associated resources, as part of decommissioning of unused systems, applications, application dependencies, or services?",
+      "quality": [
+        "You document the status of support for all released versions of your products, in an accessible location",
+        "The process includes replacement or upgrade of third-party applications, or application dependencies, that have reached end of life",
+        "Operating environments do not contain orphaned accounts, firewall rules, or other configuration artifacts"
+      ],
+      "answers": [
+        "No",
+        "Yes, some of the time",
+        "Yes, at least half of the time",
+        "Yes, most or all of the time"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "position": 90,
+      "code": "O-OM-3-B",
+      "id": "54ad3e4182844623b3290901c1a1932d",
+      "panel": "Operational Management",
+      "text": "Do you regularly evaluate the lifecycle state and support status of every software asset and underlying infrastructure component, and estimate their end of life?",
+      "quality": [
+        "Your end of life management process is agreed upon",
+        "You inform customers and user groups of product timelines to prevent disruption of service or support",
+        "You review the process at least annually"
+      ],
+      "answers": [
+        "No",
+        "Yes, for some of the assets",
+        "Yes, for at least half of the assets",
+        "Yes, for most or all of the assets"
+      ],
+      "values": [
+        0,
+        0.25,
+        0.5,
+        1
+      ]
+    }
+  ]
+}

@@ -90,7 +90,7 @@ const secarch = () => {return ({
         "type": "radiogroup",
         "id": "47c8fb0cae5944d090d7f73f7632dc9f",
         "title": "Do you evaluate the security quality of important technologies used for development?",
-        "description": "You have a list of the most important technologies used in or in support of each application",
+        "description": "You have a list of the most important technologies used in, or in support of, each application",
         "choices": [
           {
             "value": 0,

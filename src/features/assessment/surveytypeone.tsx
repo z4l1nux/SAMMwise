@@ -12,6 +12,7 @@ import SurveyButton from '../../components/buttons/surveybuttons';
 import { useRouter } from 'next/router';
 import question_desc from './surveys/question_desc';
 import './surveys/survey-pt';
+import { stampVersion } from './sammVersion';
 
 let survey: Model;
 let isDropDownButtonClicked = false;
@@ -153,7 +154,7 @@ const Mysurvey: React.FC<MySurveyProps> = (prop) => {
 
     function saveResponses() {
         const a = document.createElement('a');
-        const data: Record<string, any> = JSON.parse(sessionStorage.getItem('assessmentState')!);
+        const data: Record<string, any> = stampVersion(JSON.parse(sessionStorage.getItem('assessmentState')!));
         a.setAttribute('href', 'data:text/plain;charset=utf-8,' + encodeURIComponent(JSON.stringify(data)));
         const ts = formatDate(new Date());
         let fileName: string;
