@@ -20,7 +20,7 @@ The mission of OWASP Software Assurance Maturity Model (SAMM) is to be the prime
 
 The questionnaire follows **OWASP SAMM 2.2.0** (released 2026-07-06): 5 business functions, 15 security practices, 30 streams and 90 questions, with the question text, quality criteria and answer options taken verbatim from the [official model](https://github.com/owaspsamm/core/tree/v2.2.0). Assessment files you save are stamped with `"SAMM Version": "2.2.0"`; files without the field (saved by earlier builds) still load and score the same, because answers are stored by question position.
 
-Three practice names in the targets, action plans and charts differ from the model: **Security Architecture** (model: *Secure Architecture*), **Requirements Testing** (*Requirements-driven Testing*) and **Operations Management** (*Operational Management*). These names are the keys of the targets and action plans stored in your browser, so they are not renamed. The questionnaire itself uses the model's names, except for Security Architecture.
+One practice is shown under a different name than in the model: **Security Architecture** (model: *Secure Architecture*). Targets and action plans stored in your browser are keyed by internal practice names (`Security Architecture`, `Requirements Testing`, `Operations Management`; the last two are displayed with the model's names, *Requirements-driven Testing* and *Operational Management*), so these keys are not renamed.
 
 ## ✨ What's New in This Version
 
