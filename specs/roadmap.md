@@ -76,7 +76,7 @@ Próxima fase a ser definida em sessão futura.
 - [x] Questionário atualizado para o texto oficial do SAMM 2.2.0 (títulos, critérios, opções de resposta); estrutura e ids inalterados, respostas continuam por posição
 - [x] Tradução PT acompanhando; `Environment Management` com título traduzido
 - [x] `"SAMM Version": "2.2.0"` gravado nos JSON exportados e citado no prompt de IA
-- [x] Fixture do modelo oficial + 16 testes de fidelidade (168 → 184)
+- [x] Fixture do modelo oficial + 17 testes de fidelidade (168 → 185)
 - [x] Spec `specs/2026-12-25-samm-2-2-0/`
 - Decisão: as práticas "Security Architecture", "Requirements Testing" e "Operations Management" mantêm o nome do catálogo (os oficiais são "Secure Architecture", "Requirements-driven Testing" e "Operational Management"); renomear exigiria migrar targets/planos do `localStorage`
 

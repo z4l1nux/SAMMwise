@@ -50,7 +50,7 @@ This is a **modernized, redesigned, and security-hardened version** of SAMMwise 
 - ✅ **Custom Gauge Charts** - Built with Chart.js for better compatibility
 - ✅ **Improved Performance** - Faster load times and rendering
 - ✅ **i18n Support** - Multi-language support (English & Portuguese) via next-intl v4
-- ✅ **Unit Tests** - Jest 30 + React Testing Library (184 tests)
+- ✅ **Unit Tests** - Jest 30 + React Testing Library (185 tests)
 - ✅ **scroll-padding-top** — global CSS offset ensures sticky navbar never overlaps scrollIntoView targets
 
 ### 🤖 AI-Powered Analysis
@@ -210,7 +210,7 @@ sammwise/
 │   ├── types/                  # Shared TypeScript types (index.ts)
 │   ├── messages/               # i18n translation files (en.json, pt.json)
 │   └── styles/                 # Global CSS (Tailwind v4, SurveyJS dark overrides)
-├── __tests__/                  # Jest unit tests (184 tests)
+├── __tests__/                  # Jest unit tests (185 tests)
 └── public/                     # Static assets
 ```
 
