@@ -1,5 +1,4 @@
 <p align="center">
-    <img style="background-color:grey" src="https://owasp.org/assets/images/logo.svg" height="128">
     <h1 align="center">SAMMwise - Modernized Edition</h1>
 </p>
 
@@ -7,7 +6,7 @@
   <img alt="Next.js" src="https://img.shields.io/badge/Next.js-16.2.1-black?style=for-the-badge&logo=next.js">
   <img alt="React" src="https://img.shields.io/badge/React-18.3-blue?style=for-the-badge&logo=react">
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5.7-3178c6?style=for-the-badge&logo=typescript">
-  <img alt="License" src="https://img.shields.io/github/license/owaspsamm/sammwise?style=for-the-badge">
+  <img alt="License" src="https://img.shields.io/github/license/z4l1nux/SAMMwise?style=for-the-badge">
 </p>
 
 ## 🚀 Introduction
@@ -15,6 +14,11 @@
 The mission of OWASP Software Assurance Maturity Model (SAMM) is to be the prime maturity model for software assurance that provides an effective and measurable way for all types of organizations to analyze and improve their software security posture. OWASP SAMM supports the complete software lifecycle, including development and acquisition, and is technology and process agnostic. It is intentionally built to be evolutive and risk-driven in nature.
 
 **SAMMwise** is an open source Web App to calculate the Maturity score of an individual, enterprise, or project using the SAMM model. The application walks you through the assessment, allows you to save and re-use previously completed assessments, and presents the results in a similar style to the spreadsheet.
+
+![SAMMwise home page: dark glassmorphism theme, navigation bar, "Start Assessment" and "View Results" buttons, and three feature cards](docs/screenshots/home.png)
+
+> Screenshots in this README come from the running app with a fictional "ACME Corp"
+> assessment and made-up targets and action plans. Nothing is uploaded anywhere.
 
 ### 📐 SAMM model version
 
@@ -76,10 +80,10 @@ This is a **modernized, redesigned, and security-hardened version** of SAMMwise 
 docker pull z4l1nux/sammwise:latest
 
 # Run the container with custom name
-docker run -d -p 3500:3500 --name sammwise-app z4l1nux/sammwise:latest
+docker run -d -p 3600:3600 --name sammwise-app z4l1nux/sammwise:latest
 
 # Or run without custom name (will get random name like "sweet_hugle")
-docker run -d -p 3500:3500 z4l1nux/sammwise:latest
+docker run -d -p 3600:3600 z4l1nux/sammwise:latest
 ```
 
 ### Using Docker Compose
@@ -106,7 +110,7 @@ npm run build
 npm start
 ```
 
-The application will be available at **http://localhost:3500**
+The application will be available at **http://localhost:3600** (the port set by the `dev` and `start` scripts, the Dockerfile and `docker-compose.yml`)
 
 ## 🌍 Internationalization (i18n)
 
@@ -127,6 +131,10 @@ See [I18N Documentation](docs/I18N.md) for details on adding new languages.
 ## 📊 Features
 
 ### Assessment Page (`/assessment`)
+
+![Assessment page, Governance: the three practices of the domain as collapsible panels, with the first questions and their answer options](docs/screenshots/assessment.png)
+
+![The same assessment page in Portuguese (Brazil)](docs/screenshots/assessment-pt.png)
 - **Comprehensive Survey** - Evaluate your organization across 5 domains:
   - 🏛️ **Governance** - Security policies and organization
   - 🎨 **Design** - Security architecture and threat modeling
@@ -140,6 +148,16 @@ See [I18N Documentation](docs/I18N.md) for details on adding new languages.
 - **Domain navigation** - Dot-based navbar to jump between domains with scroll-to-top
 
 ### Results Page (`/results`)
+
+![Results page: overall score with gauge, maturity bands legend, and response count by value](docs/screenshots/results-overview.png)
+
+![Practice breakdown table with the score and maturity level of each of the 15 practices](docs/screenshots/results-breakdown.png)
+
+![Radar and bar charts of the maturity score per business function](docs/screenshots/results-business-functions.png)
+
+![Radar and bar charts of the maturity score per practice](docs/screenshots/results-practices.png)
+
+![Gap analysis: current vs target radar, largest gaps chart and shortfall table](docs/screenshots/results-gap.png)
 - **Visual Analytics** - Beautiful charts and graphs:
   - 🎯 Gauge Chart - Overall maturity score (0–3 scale)
   - 📊 Bar Charts - Response distribution and domain scores (dark-themed)
@@ -153,16 +171,22 @@ See [I18N Documentation](docs/I18N.md) for details on adding new languages.
 - **AI Analysis** - Detailed insights and improvement roadmap via LLM (prioritised around your gaps when targets are set)
 
 ### Targets Page (`/targets`)
+
+![Maturity targets page: a slider and an optional rationale note for each practice, grouped by business function](docs/screenshots/targets.png)
 - **Per-practice maturity goals** - Set a desired level (0–3, in 0.25 steps) for each of the 15 SAMM practices
 - **Grouped by business function** with sliders, optional rationale notes, and quick presets ("set all to 1/2/3")
 - **Device-local & durable** - Stored in `localStorage` (`sammwise_targets`), shared across assessments — never leaves your device
 
 ### Action Plans Page (`/action-plans`)
+
+![Action plans page: remediation tasks with priority, owner, due date, status, and an overdue badge](docs/screenshots/action-plans.png)
 - **Remediation tracking** - Create tasks tied to a practice with owner, due date, status and priority
 - **Inline status editing**, overdue highlighting, and filters by practice / status / priority
 - **Device-local & durable** - Stored in `localStorage` (`sammwise_action_plans`)
 
 ### AI Settings Page (`/ai`)
+
+![AI analysis settings: auto-analysis toggle, provider, API key and model selection](docs/screenshots/ai-settings.png)
 - **Provider Selection** - Choose from Anthropic, OpenAI, Gemini, or Ollama
 - **Dynamic Model Fetching** - Models are fetched live from the provider API
 - **Encrypted Storage** - API keys encrypted with AES-GCM, stored only on device
@@ -203,7 +227,7 @@ sammwise/
 │   ├── components/             # Shared UI components (TypeScript)
 │   │   ├── layout.tsx          # App shell (navbar + footer + glows)
 │   │   ├── navbar.tsx          # Sticky glassmorphism navbar
-│   │   ├── footer.tsx          # OWASP footer
+│   │   ├── footer.tsx          # Footer
 │   │   ├── LanguageSwitcher.tsx# Animated language dropdown
 │   │   ├── inputfile.tsx       # Drag-and-drop file upload
 │   │   └── buttons/            # NavButton, SurveyButton, DropdownButton
@@ -234,7 +258,6 @@ Copyright 2021-2026 Datacom NZ Ltd.
 
 - **OWASP SAMM Website**: [https://owaspsamm.org](https://owaspsamm.org)
 - **OWASP SAMM Documentation**: [https://owaspsamm.org/about/](https://owaspsamm.org/about/)
-- **OWASP Slack**: Join the community for support and discussions
 
 ## 🐛 Known Issues
 
@@ -245,7 +268,7 @@ Copyright 2021-2026 Datacom NZ Ltd.
 
 - Original project by **Datacom NZ Ltd.**
 - Modernization, redesign and AI integration by the community
-- OWASP Foundation for the SAMM framework
+- The [OWASP SAMM project](https://owaspsamm.org) for the SAMM model; the questionnaire text comes from it and is licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
 ## 📈 Version History
 
@@ -296,6 +319,3 @@ Copyright 2021-2026 Datacom NZ Ltd.
   - Next.js 10, React 16
   - Basic functionality
 
----
-
-<p align="center">Made with ❤️ by the OWASP Community</p>
