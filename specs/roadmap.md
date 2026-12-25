@@ -78,7 +78,7 @@ Próxima fase a ser definida em sessão futura.
 - [x] `"SAMM Version": "2.2.0"` gravado nos JSON exportados e citado no prompt de IA
 - [x] Fixture do modelo oficial + 16 testes de fidelidade (168 → 184)
 - [x] Spec `specs/2026-12-25-samm-2-2-0/`
-- Decisão: a prática "Security Architecture" mantém o nome (o oficial é "Secure Architecture"); renomear exigiria migrar targets/planos do `localStorage`
+- Decisão: as práticas "Security Architecture", "Requirements Testing" e "Operations Management" mantêm o nome do catálogo (os oficiais são "Secure Architecture", "Requirements-driven Testing" e "Operational Management"); renomear exigiria migrar targets/planos do `localStorage`
 
 ## Próximas Fases
 

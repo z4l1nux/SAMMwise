@@ -43,5 +43,6 @@
 ## Known limitations
 - `npm run typecheck` is broken before and after this change (`tsgo` is not a
   dependency); validated with `tsc --noEmit`.
-- The practice `Security Architecture` keeps its pre-2.0 name on purpose.
+- Three catalogue names differ from the model on purpose (`Security Architecture`,
+  `Requirements Testing`, `Operations Management`); a test pins them.
 - The Portuguese texts need a human review.

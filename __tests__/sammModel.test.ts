@@ -4,6 +4,7 @@ import question_desc from '../src/features/assessment/surveys/question_desc'
 import { surveyTranslationsPT } from '../src/features/assessment/surveys/translations-pt'
 import assessmentCalculator from '../src/features/assessment/graphs/testCalculator'
 import { SAMM_VERSION, SAMM_VERSION_KEY, stampVersion } from '../src/features/assessment/sammVersion'
+import { PRACTICE_NAMES } from '../src/features/maturity/practiceCatalog'
 import fixture from './fixtures/samm-2.2.0.json'
 
 /**
@@ -70,10 +71,21 @@ describe('SAMM 2.2.0 question bank', () => {
     expect(panelsOf('en').map(p => p.name)).toEqual(fixture.practices.map(p => p.panel))
   })
 
-  it('differs from the official practice names only in "Security Architecture", on purpose', () => {
+  it('uses the official practice names in the questionnaire, except "Security Architecture", on purpose', () => {
     // The name keys saved targets and action plans, so it is not renamed (see specs/2026-12-25-samm-2-2-0).
     const diverging = fixture.practices.filter(p => p.panel !== p.officialName).map(p => [p.panel, p.officialName])
     expect(diverging).toEqual([['Security Architecture', 'Secure Architecture']])
+  })
+
+  it('keeps three catalogue names that differ from the model, on purpose (they key stored targets and plans)', () => {
+    const diverging = fixture.practices
+      .map((p, i) => [PRACTICE_NAMES[i], p.officialName])
+      .filter(([catalogue, official]) => catalogue !== official)
+    expect(diverging).toEqual([
+      ['Security Architecture', 'Secure Architecture'],
+      ['Requirements Testing', 'Requirements-driven Testing'],
+      ['Operations Management', 'Operational Management'],
+    ])
   })
 
   it('keeps the quality criteria in question_desc.ts in step with the model', () => {

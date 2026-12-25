@@ -8,7 +8,7 @@
 - fix(i18n): the `Environmental Management` panel is now `Environment Management` (as in the model, the calculator and the catalogue), so its title is translated in Portuguese; also fixes a mojibake in one description
 - chore(i18n): removed 12 Portuguese translation entries that no question used
 - test: +16 tests pin the app to a fixture of the official 2.2.0 text (ids, titles, criteria, answers, order), check Portuguese coverage and stale keys, positional scoring and the version stamp (168 → 184)
-- docs: SDSD spec `specs/2026-12-25-samm-2-2-0/`; the practice **Security Architecture** keeps its name (the model says *Secure Architecture*) because the name keys saved targets and action plans
+- docs: SDSD spec `specs/2026-12-25-samm-2-2-0/`; the practice names **Security Architecture**, **Requirements Testing** and **Operations Management** in targets, action plans and charts keep their names (the model says *Secure Architecture*, *Requirements-driven Testing*, *Operational Management*) because they key saved targets and action plans
 - note: `npm run typecheck` needs `tsgo` and `npm run lint` needs `eslint-plugin-prettier`; neither is installed (not changed here), types were checked with `tsc --noEmit`
 
 ## 2026-11-27
