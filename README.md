@@ -1,5 +1,4 @@
 <p align="center">
-    <img style="background-color:grey" src="https://owasp.org/assets/images/logo.svg" height="128">
     <h1 align="center">SAMMwise - Modernized Edition</h1>
 </p>
 
@@ -7,7 +6,7 @@
   <img alt="Next.js" src="https://img.shields.io/badge/Next.js-16.2.1-black?style=for-the-badge&logo=next.js">
   <img alt="React" src="https://img.shields.io/badge/React-18.3-blue?style=for-the-badge&logo=react">
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5.7-3178c6?style=for-the-badge&logo=typescript">
-  <img alt="License" src="https://img.shields.io/github/license/owaspsamm/sammwise?style=for-the-badge">
+  <img alt="License" src="https://img.shields.io/github/license/z4l1nux/SAMMwise?style=for-the-badge">
 </p>
 
 ## 🚀 Introduction
@@ -203,7 +202,7 @@ sammwise/
 │   ├── components/             # Shared UI components (TypeScript)
 │   │   ├── layout.tsx          # App shell (navbar + footer + glows)
 │   │   ├── navbar.tsx          # Sticky glassmorphism navbar
-│   │   ├── footer.tsx          # OWASP footer
+│   │   ├── footer.tsx          # Footer
 │   │   ├── LanguageSwitcher.tsx# Animated language dropdown
 │   │   ├── inputfile.tsx       # Drag-and-drop file upload
 │   │   └── buttons/            # NavButton, SurveyButton, DropdownButton
@@ -234,7 +233,6 @@ Copyright 2021-2026 Datacom NZ Ltd.
 
 - **OWASP SAMM Website**: [https://owaspsamm.org](https://owaspsamm.org)
 - **OWASP SAMM Documentation**: [https://owaspsamm.org/about/](https://owaspsamm.org/about/)
-- **OWASP Slack**: Join the community for support and discussions
 
 ## 🐛 Known Issues
 
@@ -245,7 +243,7 @@ Copyright 2021-2026 Datacom NZ Ltd.
 
 - Original project by **Datacom NZ Ltd.**
 - Modernization, redesign and AI integration by the community
-- OWASP Foundation for the SAMM framework
+- The [OWASP SAMM project](https://owaspsamm.org) for the SAMM model; the questionnaire text comes from it and is licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
 ## 📈 Version History
 
@@ -296,6 +294,3 @@ Copyright 2021-2026 Datacom NZ Ltd.
   - Next.js 10, React 16
   - Basic functionality
 
----
-
-<p align="center">Made with ❤️ by the OWASP Community</p>
