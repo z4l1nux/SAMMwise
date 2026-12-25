@@ -86,6 +86,12 @@ Próxima fase a ser definida em sessão futura.
 - [x] Badge de licença aponta para este repositório; crédito do modelo (CC BY-SA 4.0) mantido no rodapé e README
 - [x] Teste de guarda (`__tests__/branding.test.ts`); spec `specs/2026-12-25-remove-owasp-branding/`
 
+## Phase 13 — Correção do gauge de pontuação ✅
+
+- [x] Arco do gauge proporcional à pontuação (a parte vazia era uma fatia fixa de 100, então 46% desenhava ~57° em vez de 83°); trilho neutro para a parte vazia
+- [x] Texto do gauge claro (era preto sobre o cartão escuro); a página de resultados deixa de forçar `#000000`
+- [x] Lógica das fatias em `gaugeData.ts` (pura, testável sem canvas) e `__tests__/gaugeData.test.ts`; spec `specs/2026-12-25-gauge-chart/`
+
 ## Próximas Fases
 
 Definidas em sessão futura. Candidatas levantadas mas não priorizadas:

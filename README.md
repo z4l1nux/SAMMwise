@@ -222,7 +222,7 @@ sammwise/
 │   │   │   ├── graphs/         # Chart class definitions (.ts)
 │   │   │   └── surveys/        # Survey JSON (panels, pages, translations)
 │   │   ├── maturity/           # Targets, gap analysis & action plans (catalogue + localStorage)
-│   │   ├── results/            # GaugeChart component (.tsx)
+│   │   ├── results/            # GaugeChart component and its slice data
 │   │   └── ai-analysis/        # LLM integration (settings, analysis, crypto, prompt)
 │   ├── components/             # Shared UI components (TypeScript)
 │   │   ├── layout.tsx          # App shell (navbar + footer + glows)
