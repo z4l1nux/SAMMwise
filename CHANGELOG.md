@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-28
+- fix(ci): the Semgrep check let the most severe findings through. `--severity` picks exact levels, not a minimum, so level 2 (`--severity=WARNING`) left out every `ERROR` finding; it now runs with `ERROR` and `WARNING`, and level 3 with all three
+
 ## 2026-12-25
 - fix(results): the overall score gauge drew the wrong arc (the unfilled part was a fixed slice of 100, so 46% drew about 57° of the half circle instead of 83°, and a perfect score only a quarter circle) and showed its "46% / 1.37/3" text in black on the dark card; the arc now matches the score, the unfilled part is drawn as a faint track and the text is light (+37 tests; README screenshot of the results page recaptured)
 - docs: add 11 application screenshots to the README (home, assessment in English and Portuguese, the results sections, targets, action plans, AI settings), captured from the production build with fictional "ACME Corp" data
