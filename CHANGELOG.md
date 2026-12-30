@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-30
+- fix(security): update `glob` to 15.0.20 (override `^15.0.5`), `ws` to 8.23.4 and `js-yaml` to 4.3.3, which covers Dependabot alerts #143, #144, #145, #147 and #148; `glob` 15 needs Node 20 or 22+
+
 ## 2026-12-28
 - fix(ci): the Semgrep check let the most severe findings through. `--severity` picks exact levels, not a minimum, so level 2 (`--severity=WARNING`) left out every `ERROR` finding; it now runs with `ERROR` and `WARNING`, and level 3 with all three
 
